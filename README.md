@@ -1,36 +1,70 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Kesäyrittäjyyskoulu – oppimisympäristö
 
-## Getting Started
+Tarjouksen **Osa 2**: erillinen oppimisalusta, jossa maksuton Kesäyrittäjyyskoulu-verkkokurssi suoritetaan. Noudattaa Kesäyrittäjät.fi:n visuaalista ilmettä (Poppins, #556bff, #ff7034).
 
-First, run the development server:
+## Tekniikka
+
+| Osa | Ratkaisu |
+|---|---|
+| Sovellus | Next.js 16 (App Router, TypeScript, Tailwind v4) |
+| Sisältö (moduulit, materiaalit, tehtävät) | Sanity CMS – projekti `njbo5f9l`, dataset `production` |
+| Autentikaatio + edistyminen | Supabase (EU-regioni) – sähköposti + salasana |
+| Todistus | @react-pdf/renderer, generoidaan palvelimella |
+
+## Ominaisuudet
+
+- ✅ Rekisteröityminen (etunimi + sähköposti + salasana) ja kirjautuminen
+- ✅ Käyttäjäkohtainen etenemisen seuranta, edistymispalkki, moduulikohtaiset suoritusmerkinnät
+- ✅ 5 moduulia: liikeidea, asiakas & tuotteistus, hinnoittelu, yritysmuoto, myynti
+- ✅ Tuki videoille (YouTube/Vimeo), teksteille, ladattaville materiaaleille ja tehtäville
+- ✅ Kurssin etusivu: etenemisprosentti, suoritetut/jäljellä olevat moduulit, "Jatka opiskelua"
+- ✅ Valmistumisnäkymä + ladattava PDF-todistus
+- ✅ Mobiiliystävällinen, suomenkielinen käyttöliittymä
+- ✅ Reittisuojaus (`src/proxy.ts`): kurssisivut vaativat kirjautumisen
+
+## Käyttöönotto
+
+### 1. Supabase (kertaluontoinen)
+
+1. Luo projekti osoitteessa [supabase.com/dashboard](https://supabase.com/dashboard) – **regioniksi EU** (esim. `eu-north-1`, Tukholma).
+2. Avaa SQL Editor ja aja [supabase/migrations/0001_init.sql](supabase/migrations/0001_init.sql).
+3. Kopioi *Project Settings → API* -sivulta URL ja `anon public` -avain tiedostoon `.env.local`:
+   ```
+   NEXT_PUBLIC_SUPABASE_URL=https://xxxx.supabase.co
+   NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJ...
+   ```
+4. (Valinnainen) *Authentication → Providers → Email*: kytke "Confirm email" pois, jos haluat, että käyttäjät pääsevät kurssille heti ilman vahvistusviestiä.
+
+> Ennen kuin avaimet ovat paikallaan, sovellus ohjaa kaikki pyynnöt `/setup`-ohjesivulle.
+
+### 2. Kehityspalvelin
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 3. Sisällön muokkaus
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Moduulien tekstit, videot, materiaalit ja tehtävät muokataan Sanityssä (dokumenttityypit `courseModule` ja `courseInfo`). Muutokset näkyvät sovelluksessa ilman koodimuutoksia (välimuisti 60 s).
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Rakenne
 
-## Learn More
+```
+src/
+  proxy.ts                  # reittisuojaus + setup-ohjaus (Next 16: proxy, ei middleware)
+  lib/sanity.ts             # Sanity-client + GROQ-kyselyt
+  lib/supabase/             # Supabase SSR -clientit
+  components/               # Header, ProgressBar, VideoEmbed, ModuleContent
+  app/
+    (auth)/                 # kirjaudu, rekisteroidy, vahvista + server actions
+    kurssi/                 # kurssin etusivu + moduulisivut + suoritus-actions
+    valmis/                 # valmistumisnäkymä
+    api/todistus/           # PDF-todistuksen generointi
+    setup/                  # ohjesivu, kun Supabase puuttuu
+supabase/migrations/        # tietokantaskeema (profiilit, edistyminen, RLS)
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Integraatio Osa 1:een (markkinointisivu)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Markkinointisivun "Aloita maksuton kurssi" -lomake ohjaa käyttäjän tämän sovelluksen osoitteeseen `/rekisteroidy`. Ilmoittautumistiedot (etunimi + sähköposti) viedään sähköposti-/CRM-järjestelmään markkinointisivun lomakkeen kautta; tämä alusta hoitaa kurssitunnukset ja edistymisen.
