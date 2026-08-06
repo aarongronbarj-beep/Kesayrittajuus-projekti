@@ -1,35 +1,28 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import { createClient } from "@/lib/supabase/server";
+import { createNhostClient } from "@/lib/nhost/server";
+import { firstNameFromSession, getCompletedModuleIds } from "@/lib/nhost/progress";
 import { getCourseInfo, getModules } from "@/lib/sanity";
 
 export const metadata: Metadata = { title: "Kurssi suoritettu!" };
 
 export default async function DonePage() {
-  const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
+  const nhost = await createNhostClient();
 
-  const [info, modules, { data: progress }] = await Promise.all([
+  const [info, modules, done] = await Promise.all([
     getCourseInfo(),
     getModules(),
-    supabase
-      .from("module_progress")
-      .select("module_id")
-      .eq("user_id", user!.id),
+    getCompletedModuleIds(nhost),
   ]);
 
-  const done = new Set((progress ?? []).map((p) => p.module_id));
   const allDone =
     modules.length > 0 && modules.every((m) => done.has(m._id));
 
   // Todistus vain, kun kaikki moduulit on suoritettu
   if (!allDone) redirect("/kurssi");
 
-  const firstName =
-    (user?.user_metadata?.first_name as string | undefined) ?? "";
+  const firstName = firstNameFromSession(nhost.getUserSession()) ?? "";
 
   return (
     <div className="mx-auto max-w-2xl">

@@ -2,12 +2,21 @@
 
 import { redirect } from "next/navigation";
 import { revalidatePath } from "next/cache";
-import { createClient } from "@/lib/supabase/server";
+import { FetchError } from "@nhost/nhost-js/fetch";
+import type { ErrorResponse } from "@nhost/nhost-js/auth";
+import { createNhostClient } from "@/lib/nhost/server";
 
 function sanitizeNext(value: FormDataEntryValue | null): string {
   const next = typeof value === "string" ? value : "";
   // Sallitaan vain sovelluksen sisäiset polut
   return next.startsWith("/") && !next.startsWith("//") ? next : "/kurssi";
+}
+
+function authErrorCode(err: unknown): string | null {
+  if (err instanceof FetchError) {
+    return (err.body as ErrorResponse)?.error ?? null;
+  }
+  return null;
 }
 
 export async function login(formData: FormData) {
@@ -19,10 +28,14 @@ export async function login(formData: FormData) {
     redirect(`/kirjaudu?virhe=puuttuu&seuraava=${encodeURIComponent(next)}`);
   }
 
-  const supabase = await createClient();
-  const { error } = await supabase.auth.signInWithPassword({ email, password });
-
-  if (error) {
+  const nhost = await createNhostClient();
+  try {
+    await nhost.auth.signInEmailPassword({ email, password });
+  } catch (err) {
+    // unverified-user -> ohjaa vahvistussivulle, muuten yleinen kirjautumisvirhe
+    if (authErrorCode(err) === "unverified-user") {
+      redirect(`/vahvista?email=${encodeURIComponent(email)}`);
+    }
     redirect(
       `/kirjaudu?virhe=kirjautuminen&seuraava=${encodeURIComponent(next)}`,
     );
@@ -44,22 +57,27 @@ export async function register(formData: FormData) {
     redirect("/rekisteroidy?virhe=salasana");
   }
 
-  const supabase = await createClient();
-  const { data, error } = await supabase.auth.signUp({
-    email,
-    password,
-    options: {
-      data: { first_name: firstName },
-    },
-  });
-
-  if (error) {
-    const code = error.code === "user_already_exists" ? "olemassa" : "rekisterointi";
+  const nhost = await createNhostClient();
+  let hasSession = false;
+  try {
+    const { body } = await nhost.auth.signUpEmailPassword({
+      email,
+      password,
+      options: {
+        displayName: firstName,
+        metadata: { first_name: firstName },
+      },
+    });
+    hasSession = Boolean(body.session);
+  } catch (err) {
+    const code = authErrorCode(err) === "user-already-exists"
+      ? "olemassa"
+      : "rekisterointi";
     redirect(`/rekisteroidy?virhe=${code}`);
   }
 
   // Jos sähköpostivahvistus on päällä, sessiota ei vielä ole
-  if (!data.session) {
+  if (!hasSession) {
     redirect(`/vahvista?email=${encodeURIComponent(email)}`);
   }
 
@@ -68,8 +86,14 @@ export async function register(formData: FormData) {
 }
 
 export async function logout() {
-  const supabase = await createClient();
-  await supabase.auth.signOut();
+  const nhost = await createNhostClient();
+  const session = nhost.getUserSession();
+  try {
+    await nhost.auth.signOut({ refreshToken: session?.refreshToken });
+  } catch {
+    // Sivuutetaan – tyhjennetään sessio joka tapauksessa
+  }
+  nhost.clearSession();
   revalidatePath("/", "layout");
   redirect("/kirjaudu");
 }

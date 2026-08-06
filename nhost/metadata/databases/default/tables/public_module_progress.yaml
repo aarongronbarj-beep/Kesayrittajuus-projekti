@@ -1,0 +1,30 @@
+table:
+  name: module_progress
+  schema: public
+# Käyttäjä saa käsitellä vain omia rivejään. Nämä oikeudet korvaavat aiemmat
+# Supabase-RLS-säännöt (auth.uid() -> X-Hasura-User-Id).
+insert_permissions:
+  - role: user
+    permission:
+      check:
+        user_id:
+          _eq: X-Hasura-User-Id
+      set:
+        user_id: x-hasura-user-id
+      columns:
+        - module_id
+select_permissions:
+  - role: user
+    permission:
+      columns:
+        - module_id
+        - completed_at
+      filter:
+        user_id:
+          _eq: X-Hasura-User-Id
+delete_permissions:
+  - role: user
+    permission:
+      filter:
+        user_id:
+          _eq: X-Hasura-User-Id

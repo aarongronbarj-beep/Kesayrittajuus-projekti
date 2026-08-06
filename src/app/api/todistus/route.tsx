@@ -7,7 +7,8 @@ import {
   StyleSheet,
   renderToBuffer,
 } from "@react-pdf/renderer";
-import { createClient } from "@/lib/supabase/server";
+import { createNhostClient } from "@/lib/nhost/server";
+import { firstNameFromSession, getProgress } from "@/lib/nhost/progress";
 import { getCourseInfo, getModules } from "@/lib/sanity";
 
 export const runtime = "nodejs";
@@ -85,26 +86,21 @@ const styles = StyleSheet.create({
 });
 
 export async function GET() {
-  const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
+  const nhost = await createNhostClient();
+  const session = nhost.getUserSession();
 
-  if (!user) {
+  if (!session) {
     return NextResponse.json({ error: "Ei kirjautunut" }, { status: 401 });
   }
 
-  const [info, modules, { data: progress }] = await Promise.all([
+  const [info, modules, progress] = await Promise.all([
     getCourseInfo(),
     getModules(),
-    supabase
-      .from("module_progress")
-      .select("module_id, completed_at")
-      .eq("user_id", user.id),
+    getProgress(nhost),
   ]);
 
   const done = new Map(
-    (progress ?? []).map((p) => [p.module_id, p.completed_at as string]),
+    progress.map((p) => [p.module_id, p.completed_at]),
   );
   const allDone = modules.length > 0 && modules.every((m) => done.has(m._id));
 
@@ -115,8 +111,7 @@ export async function GET() {
     );
   }
 
-  const firstName =
-    (user.user_metadata?.first_name as string | undefined) ?? "Kurssilainen";
+  const firstName = firstNameFromSession(session) ?? "Kurssilainen";
 
   // Valmistumispäivä = viimeisimmän moduulin suorituspäivä
   const completionDate = new Date(

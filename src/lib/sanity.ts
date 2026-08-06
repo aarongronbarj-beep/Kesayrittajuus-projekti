@@ -3,9 +3,13 @@ import { createImageUrlBuilder } from "@sanity/image-url";
 import type { SanityImageSource } from "@sanity/image-url";
 import type { PortableTextBlock } from "@portabletext/react";
 
+export const isSanityConfigured = Boolean(
+  process.env.NEXT_PUBLIC_SANITY_PROJECT_ID && process.env.NEXT_PUBLIC_SANITY_DATASET,
+);
+
 export const sanityClient = createClient({
-  projectId: process.env.NEXT_PUBLIC_SANITY_PROJECT_ID,
-  dataset: process.env.NEXT_PUBLIC_SANITY_DATASET,
+  projectId: process.env.NEXT_PUBLIC_SANITY_PROJECT_ID || "placeholder",
+  dataset: process.env.NEXT_PUBLIC_SANITY_DATASET || "production",
   apiVersion: "2025-01-01",
   useCdn: true,
   token: process.env.SANITY_API_READ_TOKEN,
@@ -74,6 +78,7 @@ const moduleSummaryFields = groq`
 `;
 
 export async function getCourseInfo(): Promise<CourseInfo | null> {
+  if (!isSanityConfigured) return null;
   return sanityClient.fetch(
     groq`*[_type == "courseInfo"][0]{ title, tagline, description, certificateTitle, certificateText }`,
     {},
@@ -82,6 +87,7 @@ export async function getCourseInfo(): Promise<CourseInfo | null> {
 }
 
 export async function getModules(): Promise<CourseModuleSummary[]> {
+  if (!isSanityConfigured) return [];
   return sanityClient.fetch(
     groq`*[_type == "courseModule"] | order(order asc) { ${moduleSummaryFields} }`,
     {},
@@ -90,6 +96,7 @@ export async function getModules(): Promise<CourseModuleSummary[]> {
 }
 
 export async function getModuleBySlug(slug: string): Promise<CourseModule | null> {
+  if (!isSanityConfigured) return null;
   return sanityClient.fetch(
     groq`*[_type == "courseModule" && slug.current == $slug][0]{
       _id,

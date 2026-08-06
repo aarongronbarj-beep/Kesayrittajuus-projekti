@@ -1,27 +1,21 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { createClient } from "@/lib/supabase/server";
+import { createNhostClient } from "@/lib/nhost/server";
+import { getCompletedModuleIds } from "@/lib/nhost/progress";
 import { getCourseInfo, getModules } from "@/lib/sanity";
 import ProgressBar from "@/components/ProgressBar";
 
 export const metadata: Metadata = { title: "Kurssin etusivu" };
 
 export default async function CourseHomePage() {
-  const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
+  const nhost = await createNhostClient();
 
-  const [info, modules, { data: progress }] = await Promise.all([
+  const [info, modules, done] = await Promise.all([
     getCourseInfo(),
     getModules(),
-    supabase
-      .from("module_progress")
-      .select("module_id")
-      .eq("user_id", user!.id),
+    getCompletedModuleIds(nhost),
   ]);
 
-  const done = new Set((progress ?? []).map((p) => p.module_id));
   const completedCount = modules.filter((m) => done.has(m._id)).length;
   const total = modules.length;
   const percent = total > 0 ? (completedCount / total) * 100 : 0;

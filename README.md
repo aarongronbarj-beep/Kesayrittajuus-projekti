@@ -8,7 +8,7 @@ Tarjouksen **Osa 2**: erillinen oppimisalusta, jossa maksuton Kesäyrittäjyysko
 |---|---|
 | Sovellus | Next.js 16 (App Router, TypeScript, Tailwind v4) |
 | Sisältö (moduulit, materiaalit, tehtävät) | Sanity CMS – projekti `njbo5f9l`, dataset `production` |
-| Autentikaatio + edistyminen | Supabase (EU-regioni) – sähköposti + salasana |
+| Autentikaatio + edistyminen | Nhost (EU-regioni `eu-central-1`) – sähköposti + salasana, Hasura GraphQL |
 | Todistus | @react-pdf/renderer, generoidaan palvelimella |
 
 ## Ominaisuudet
@@ -24,18 +24,22 @@ Tarjouksen **Osa 2**: erillinen oppimisalusta, jossa maksuton Kesäyrittäjyysko
 
 ## Käyttöönotto
 
-### 1. Supabase (kertaluontoinen)
+### 1. Nhost (kertaluontoinen)
 
-1. Luo projekti osoitteessa [supabase.com/dashboard](https://supabase.com/dashboard) – **regioniksi EU** (esim. `eu-north-1`, Tukholma).
-2. Avaa SQL Editor ja aja [supabase/migrations/0001_init.sql](supabase/migrations/0001_init.sql).
-3. Kopioi *Project Settings → API* -sivulta URL ja `anon public` -avain tiedostoon `.env.local`:
+1. Luo projekti osoitteessa [app.nhost.io](https://app.nhost.io) – **regioniksi EU** (`eu-central-1`).
+2. Vie tietokanta ja käyttöoikeudet pilveen `nhost/`-kansiosta: `nhost link` ja `nhost project up`
+   (yksityiskohdat: [nhost/README.md](nhost/README.md)). Tämä luo `module_progress`-taulun ja
+   Hasuran käyttöoikeudet (korvaa aiemman Supabasen RLS:n).
+3. Kopioi projektin *Subdomain* ja *Region* tiedostoon `.env.local`:
    ```
-   NEXT_PUBLIC_SUPABASE_URL=https://xxxx.supabase.co
-   NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJ...
+   NHOST_SUBDOMAIN=xxxxxxxx
+   NHOST_REGION=eu-central-1
    ```
-4. (Valinnainen) *Authentication → Providers → Email*: kytke "Confirm email" pois, jos haluat, että käyttäjät pääsevät kurssille heti ilman vahvistusviestiä.
+4. (Valinnainen) Kytke sähköpostivahvistus päälle/pois `nhost/nhost.toml`:n
+   `auth.method.emailPassword.emailVerificationRequired`-asetuksesta. Jos päällä, rekisteröinti
+   ohjaa käyttäjän `/vahvista`-sivulle.
 
-> Ennen kuin avaimet ovat paikallaan, sovellus ohjaa kaikki pyynnöt `/setup`-ohjesivulle.
+> Ennen kuin tunnukset ovat paikallaan, sovellus ohjaa kaikki pyynnöt `/setup`-ohjesivulle.
 
 ### 2. Kehityspalvelin
 
@@ -54,15 +58,15 @@ Moduulien tekstit, videot, materiaalit ja tehtävät muokataan Sanityssä (dokum
 src/
   proxy.ts                  # reittisuojaus + setup-ohjaus (Next 16: proxy, ei middleware)
   lib/sanity.ts             # Sanity-client + GROQ-kyselyt
-  lib/supabase/             # Supabase SSR -clientit
+  lib/nhost/                # Nhost server/proxy -clientit + edistymisen GraphQL
   components/               # Header, ProgressBar, VideoEmbed, ModuleContent
   app/
     (auth)/                 # kirjaudu, rekisteroidy, vahvista + server actions
     kurssi/                 # kurssin etusivu + moduulisivut + suoritus-actions
     valmis/                 # valmistumisnäkymä
     api/todistus/           # PDF-todistuksen generointi
-    setup/                  # ohjesivu, kun Supabase puuttuu
-supabase/migrations/        # tietokantaskeema (profiilit, edistyminen, RLS)
+    setup/                  # ohjesivu, kun Nhost puuttuu
+nhost/                      # backend config-as-code: migraatio + Hasura-oikeudet
 ```
 
 ## Integraatio Osa 1:een (markkinointisivu)

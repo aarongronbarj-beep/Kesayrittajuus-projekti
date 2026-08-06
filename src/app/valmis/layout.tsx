@@ -1,18 +1,14 @@
 import Header from "@/components/Header";
-import { createClient } from "@/lib/supabase/server";
+import { createNhostClient } from "@/lib/nhost/server";
+import { firstNameFromSession } from "@/lib/nhost/progress";
 
 export default async function DoneLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
-
-  const firstName =
-    (user?.user_metadata?.first_name as string | undefined) ?? null;
+  const nhost = await createNhostClient();
+  const firstName = firstNameFromSession(nhost.getUserSession());
 
   return (
     <>
