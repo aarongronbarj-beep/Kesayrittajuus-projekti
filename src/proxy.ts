@@ -1,5 +1,6 @@
-import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
+import { createNhostProxyClient } from "./lib/nhost/server";
+import { isNhostConfigured } from "./lib/nhost/config";
 
 const PROTECTED_PREFIXES = ["/kurssi", "/valmis", "/api/todistus"];
 const AUTH_PAGES = ["/kirjaudu", "/rekisteroidy"];
@@ -7,13 +8,8 @@ const AUTH_PAGES = ["/kirjaudu", "/rekisteroidy"];
 export async function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
-  const supabaseConfigured = Boolean(
-    process.env.NEXT_PUBLIC_SUPABASE_URL &&
-      process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY,
-  );
-
-  // Supabasea ei ole vielä konfiguroitu -> ohjaa asennussivulle
-  if (!supabaseConfigured) {
+  // Nhostia ei ole vielä konfiguroitu -> ohjaa asennussivulle
+  if (!isNhostConfigured()) {
     if (pathname !== "/setup") {
       return NextResponse.redirect(new URL("/setup", request.url));
     }
@@ -24,47 +20,35 @@ export async function proxy(request: NextRequest) {
     return NextResponse.redirect(new URL("/", request.url));
   }
 
-  let supabaseResponse = NextResponse.next({ request });
+  const response = NextResponse.next({ request });
 
-  const supabase = createServerClient(
-    process.env.NEXT_PUBLIC_SUPABASE_URL!,
-    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
-    {
-      cookies: {
-        getAll() {
-          return request.cookies.getAll();
-        },
-        setAll(cookiesToSet) {
-          cookiesToSet.forEach(({ name, value }) =>
-            request.cookies.set(name, value),
-          );
-          supabaseResponse = NextResponse.next({ request });
-          cookiesToSet.forEach(({ name, value, options }) =>
-            supabaseResponse.cookies.set(name, value, options),
-          );
-        },
-      },
-    },
-  );
+  const nhost = createNhostProxyClient(request, response);
 
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
+  // Päivitä sessio (uusi access token) jos se on vanhenemassa. Kirjoittaa
+  // tuoreet evästeet vastaukseen storage-adapterin kautta.
+  let session = nhost.getUserSession();
+  if (session) {
+    try {
+      session = await nhost.refreshSession(60);
+    } catch {
+      session = null;
+    }
+  }
 
   const isProtected = PROTECTED_PREFIXES.some((p) => pathname.startsWith(p));
   const isAuthPage = AUTH_PAGES.some((p) => pathname.startsWith(p));
 
-  if (!user && isProtected) {
+  if (!session && isProtected) {
     const url = new URL("/kirjaudu", request.url);
     url.searchParams.set("seuraava", pathname);
     return NextResponse.redirect(url);
   }
 
-  if (user && isAuthPage) {
+  if (session && isAuthPage) {
     return NextResponse.redirect(new URL("/kurssi", request.url));
   }
 
-  return supabaseResponse;
+  return response;
 }
 
 export const config = {

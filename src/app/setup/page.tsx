@@ -4,16 +4,16 @@ export const metadata: Metadata = { title: "Asennus kesken" };
 
 const steps = [
   {
-    title: "Luo Supabase-projekti",
-    body: "Mene osoitteeseen supabase.com/dashboard ja luo uusi projekti. Valitse regioniksi EU (esim. eu-north-1, Tukholma) tietosuojavaatimusten täyttämiseksi.",
+    title: "Luo Nhost-projekti",
+    body: "Mene osoitteeseen app.nhost.io ja luo uusi projekti. Valitse regioniksi EU (eu-central-1) tietosuojavaatimusten täyttämiseksi.",
   },
   {
-    title: "Aja tietokantamigraatio",
-    body: "Avaa projektin SQL Editor ja aja tiedoston supabase/migrations/0001_init.sql sisältö. Se luo profiilit, edistymistaulun ja tietoturvasäännöt (RLS).",
+    title: "Vie tietokanta ja käyttöoikeudet",
+    body: "Linkitä repo (nhost link) ja aja nhost project up. Se luo module_progress-taulun ja Hasuran käyttöoikeudet nhost/-kansion migraatioista ja metadatasta. Ohjeet: nhost/README.md.",
   },
   {
-    title: "Kopioi avaimet .env.local-tiedostoon",
-    body: "Project Settings → API: kopioi Project URL kohtaan NEXT_PUBLIC_SUPABASE_URL ja anon public -avain kohtaan NEXT_PUBLIC_SUPABASE_ANON_KEY.",
+    title: "Kopioi tunnukset .env.local-tiedostoon",
+    body: "Projektin asetuksista: kopioi Subdomain kohtaan NHOST_SUBDOMAIN ja Region kohtaan NHOST_REGION (eu-central-1).",
   },
   {
     title: "Käynnistä sovellus uudelleen",
@@ -29,11 +29,11 @@ export default function SetupPage() {
           🛠️
         </div>
         <h1 className="mb-2 text-2xl font-extrabold text-ink">
-          Melkein valmista – Supabase puuttuu vielä
+          Melkein valmista – Nhost puuttuu vielä
         </h1>
         <p className="mb-6 text-sm text-ink-soft">
           Sisältö (Sanity) on jo kytketty. Autentikaatio ja edistymisen seuranta
-          tarvitsevat Supabase-projektin. Tee nämä neljä vaihetta:
+          tarvitsevat Nhost-projektin. Tee nämä neljä vaihetta:
         </p>
         <ol className="space-y-4">
           {steps.map((step, i) => (

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { createClient } from "@/lib/supabase/server";
+import { createNhostClient } from "@/lib/nhost/server";
+import { getCompletedModuleIds } from "@/lib/nhost/progress";
 import { getModuleBySlug, getModules } from "@/lib/sanity";
 import ModuleContent from "@/components/ModuleContent";
 import VideoEmbed from "@/components/VideoEmbed";
@@ -23,23 +24,16 @@ export default async function ModulePage({
 }) {
   const { slug } = await params;
 
-  const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
+  const nhost = await createNhostClient();
 
-  const [courseModule, modules, { data: progress }] = await Promise.all([
+  const [courseModule, modules, done] = await Promise.all([
     getModuleBySlug(slug),
     getModules(),
-    supabase
-      .from("module_progress")
-      .select("module_id")
-      .eq("user_id", user!.id),
+    getCompletedModuleIds(nhost),
   ]);
 
   if (!courseModule) notFound();
 
-  const done = new Set((progress ?? []).map((p) => p.module_id));
   const isDone = done.has(courseModule._id);
 
   const index = modules.findIndex((m) => m._id === courseModule._id);

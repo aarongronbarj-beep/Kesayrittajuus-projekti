@@ -1,0 +1,68 @@
+# Nhost-projektin konfiguraatio.
+#
+# HUOM: version-kentät (hasura/auth/postgres/storage) muuttuvat alustan mukana.
+# Aja tarvittaessa `nhost config validate` ja päivitä versiot CLI:n ehdottamiin.
+# Sovelluksen kannalta oleelliset asetukset ovat [auth]-lohkossa (email+salasana,
+# passwordMinLength = 8, oletusrooli 'user').
+
+[global]
+
+[hasura]
+version = 'v2.44.0'
+adminSecret = '{{ secrets.HASURA_GRAPHQL_ADMIN_SECRET }}'
+webhookSecret = '{{ secrets.NHOST_WEBHOOK_SECRET }}'
+
+[[hasura.jwtSecrets]]
+type = 'HS256'
+key = '{{ secrets.HASURA_GRAPHQL_JWT_SECRET }}'
+
+[hasura.settings]
+corsDomain = ['*']
+devMode = true
+enableConsole = true
+enableRemoteSchemaPermissions = false
+enabledAPIs = ['metadata', 'graphql', 'pgdump', 'config']
+
+[functions]
+[functions.node]
+version = 20
+
+[auth]
+version = '0.36.0'
+
+[auth.redirections]
+clientUrl = 'http://localhost:3000'
+allowedUrls = []
+
+[auth.signUp]
+enabled = true
+
+[auth.user]
+[auth.user.roles]
+default = 'user'
+allowed = ['user', 'me']
+
+[auth.session]
+[auth.session.accessToken]
+expiresIn = 900
+[auth.session.refreshToken]
+expiresIn = 2592000
+
+[auth.method]
+[auth.method.emailPassword]
+hibpEnabled = false
+# Aseta tämä true:ksi jos haluat sähköpostivahvistuksen. Sovellus tukee
+# molempia: jos vahvistus on päällä, rekisteröinti ohjaa /vahvista-sivulle.
+emailVerificationRequired = false
+passwordMinLength = 8
+
+[auth.method.emailPasswordless]
+enabled = false
+
+[postgres]
+version = '14.11-20240909-1'
+
+[provider]
+
+[storage]
+version = '0.6.1'
