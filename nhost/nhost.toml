@@ -9,12 +9,10 @@
 
 [hasura]
 version = 'v2.44.0'
-adminSecret = '{{ secrets.NHOST_ADMIN_SECRET }}'
-webhookSecret = '{{ secrets.NHOST_WEBHOOK_SECRET }}'
-
-[[hasura.jwtSecrets]]
-type = 'HS256'
-key = '{{ secrets.NHOST_JWT_SECRET }}'
+# adminSecret/webhookSecret/jwtSecrets jätetty pois tahallaan: Nhost Cloud
+# generoi ja hallinnoi näitä automaattisesti projektin luonnin yhteydessä.
+# Config-templating ({{ secrets.X }}) on vain erikseen määriteltäville
+# custom-salaisuuksille, ei näille alustan omille arvoille.
 
 [hasura.settings]
 corsDomain = ['*']
