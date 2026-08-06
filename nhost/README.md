@@ -20,6 +20,12 @@ versionhallinnassa. Se korvaa aiemman Supabase-setupin.
 4. Vie migraatiot ja metadata pilveen:
    - `nhost project up` (tai dashboard/Hasura-konsolista `hasura migrate apply`
      + `hasura metadata apply`).
+   - **Jos GitHub on yhdistetty dashboardista** (Settings → Deployments): deploy
+     laukeaa automaattisesti aina kun `master`-haaraan pushataan. Jos
+     dashboard näyttää "No deployments yet" vaikka repo on jo yhdistetty,
+     GitHub-webhook ei ole vielä lauennut kertaakaan — riittää, että pushaat
+     minkä tahansa uuden commitin `master`-haaraan, niin ensimmäinen deploy
+     käynnistyy.
 5. Kopioi projektin **Subdomain** ja **Region** sovelluksen `.env.local`-tiedostoon:
    ```
    NHOST_SUBDOMAIN=<subdomain>
