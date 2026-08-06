@@ -6,7 +6,7 @@ export const metadata: Metadata = { title: "Aloita maksuton kurssi" };
 
 const ERRORS: Record<string, string> = {
   puuttuu: "Täytä kaikki kentät.",
-  salasana: "Salasanan tulee olla vähintään 8 merkkiä pitkä.",
+  salasana: "Salasana on liian lyhyt. Kokeile pidempää salasanaa (esim. 10+ merkkiä).",
   olemassa: "Tällä sähköpostilla on jo tunnus. Kirjaudu sisään.",
   liikaa: "Liikaa yrityksiä lyhyessä ajassa. Odota hetki ja yritä uudelleen.",
   rekisterointi: "Rekisteröityminen epäonnistui. Yritä hetken päästä uudelleen.",
@@ -74,10 +74,10 @@ export default async function RegisterPage({
             name="password"
             type="password"
             required
-            minLength={8}
+            minLength={10}
             autoComplete="new-password"
             className="w-full rounded-card border border-ink/15 bg-white px-4 py-2.5 text-ink outline-none transition focus:border-brand focus:ring-2 focus:ring-brand/25"
-            placeholder="Vähintään 8 merkkiä"
+            placeholder="Vähintään 10 merkkiä"
           />
         </div>
         <button

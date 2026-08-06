@@ -54,7 +54,7 @@ export async function register(formData: FormData) {
   if (!firstName || !email || !password) {
     redirect("/rekisteroidy?virhe=puuttuu");
   }
-  if (password.length < 8) {
+  if (password.length < 10) {
     redirect("/rekisteroidy?virhe=salasana");
   }
 
@@ -77,7 +77,9 @@ export async function register(formData: FormData) {
         ? "olemassa"
         : errCode === "too-many-requests"
           ? "liikaa"
-          : "rekisterointi";
+          : errCode === "password-too-short"
+            ? "salasana"
+            : "rekisterointi";
     redirect(`/rekisteroidy?virhe=${virhe}`);
   }
 
