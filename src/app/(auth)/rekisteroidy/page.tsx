@@ -8,6 +8,7 @@ const ERRORS: Record<string, string> = {
   puuttuu: "Täytä kaikki kentät.",
   salasana: "Salasanan tulee olla vähintään 8 merkkiä pitkä.",
   olemassa: "Tällä sähköpostilla on jo tunnus. Kirjaudu sisään.",
+  liikaa: "Liikaa yrityksiä lyhyessä ajassa. Odota hetki ja yritä uudelleen.",
   rekisterointi: "Rekisteröityminen epäonnistui. Yritä hetken päästä uudelleen.",
 };
 

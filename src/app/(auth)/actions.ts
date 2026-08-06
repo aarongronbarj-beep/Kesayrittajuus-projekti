@@ -14,6 +14,7 @@ function sanitizeNext(value: FormDataEntryValue | null): string {
 
 function authErrorCode(err: unknown): string | null {
   if (err instanceof FetchError) {
+    if (err.status === 429) return "too-many-requests";
     return (err.body as ErrorResponse)?.error ?? null;
   }
   return null;
@@ -32,13 +33,13 @@ export async function login(formData: FormData) {
   try {
     await nhost.auth.signInEmailPassword({ email, password });
   } catch (err) {
-    // unverified-user -> ohjaa vahvistussivulle, muuten yleinen kirjautumisvirhe
-    if (authErrorCode(err) === "unverified-user") {
+    const code = authErrorCode(err);
+    // unverified-user -> ohjaa vahvistussivulle, muuten kirjautumisvirhe
+    if (code === "unverified-user") {
       redirect(`/vahvista?email=${encodeURIComponent(email)}`);
     }
-    redirect(
-      `/kirjaudu?virhe=kirjautuminen&seuraava=${encodeURIComponent(next)}`,
-    );
+    const virhe = code === "too-many-requests" ? "liikaa" : "kirjautuminen";
+    redirect(`/kirjaudu?virhe=${virhe}&seuraava=${encodeURIComponent(next)}`);
   }
 
   revalidatePath("/", "layout");
@@ -70,10 +71,14 @@ export async function register(formData: FormData) {
     });
     hasSession = Boolean(body.session);
   } catch (err) {
-    const code = authErrorCode(err) === "user-already-exists"
-      ? "olemassa"
-      : "rekisterointi";
-    redirect(`/rekisteroidy?virhe=${code}`);
+    const errCode = authErrorCode(err);
+    const virhe =
+      errCode === "email-already-in-use"
+        ? "olemassa"
+        : errCode === "too-many-requests"
+          ? "liikaa"
+          : "rekisterointi";
+    redirect(`/rekisteroidy?virhe=${virhe}`);
   }
 
   // Jos sähköpostivahvistus on päällä, sessiota ei vielä ole

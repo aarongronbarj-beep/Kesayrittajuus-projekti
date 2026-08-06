@@ -7,6 +7,7 @@ export const metadata: Metadata = { title: "Kirjaudu sisään" };
 const ERRORS: Record<string, string> = {
   puuttuu: "Täytä sekä sähköposti että salasana.",
   kirjautuminen: "Kirjautuminen epäonnistui. Tarkista sähköposti ja salasana.",
+  liikaa: "Liikaa yrityksiä lyhyessä ajassa. Odota hetki ja yritä uudelleen.",
 };
 
 export default async function LoginPage({
