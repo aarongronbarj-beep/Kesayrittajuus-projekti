@@ -17,7 +17,7 @@ export default async function CourseLayout({
         {children}
       </main>
       <footer className="border-t border-ink/5 bg-white py-6 text-center text-xs text-ink-muted">
-        Kesäyrittäjyyskoulu · Kesäyrittäjät.fi
+        Kesäyrittäjyysakatemia · Kesäyrittäjät.fi
       </footer>
     </>
   );

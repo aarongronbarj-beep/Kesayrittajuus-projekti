@@ -125,7 +125,7 @@ export async function GET() {
 
   const buffer = await renderToBuffer(
     <Document
-      title={`Todistus – ${info?.title ?? "Kesäyrittäjyyskoulu"}`}
+      title={`Todistus – ${info?.title ?? "Kesäyrittäjyysakatemia"}`}
       author="Kesäyrittäjät.fi"
     >
       <Page size="A4" orientation="landscape" style={styles.page}>
@@ -134,11 +134,11 @@ export async function GET() {
             {info?.certificateTitle ?? "Todistus"}
           </Text>
           <Text style={styles.courseTitle}>
-            {info?.title ?? "Kesäyrittäjyyskoulu"}
+            {info?.title ?? "Kesäyrittäjyysakatemia"}
           </Text>
           <Text style={styles.certText}>
             {info?.certificateText ??
-              "Todistus maksuttoman Kesäyrittäjyyskurssin suorittamisesta"}
+              "Todistus maksuttoman Kesäyrittäjyysakatemian suorittamisesta"}
           </Text>
 
           <Text style={styles.name}>{firstName}</Text>
@@ -150,7 +150,7 @@ export async function GET() {
           </Text>
 
           <View style={styles.divider} />
-          <Text style={styles.footer}>Kesäyrittäjät.fi · Kesäyrittäjyyskoulu</Text>
+          <Text style={styles.footer}>Kesäyrittäjät.fi · Kesäyrittäjyysakatemia</Text>
         </View>
       </Page>
     </Document>,

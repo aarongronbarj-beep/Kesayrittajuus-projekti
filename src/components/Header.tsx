@@ -14,7 +14,7 @@ export default function Header({
             K
           </span>
           <span className="font-bold text-ink leading-tight">
-            Kesäyrittäjyyskoulu
+            Kesäyrittäjyysakatemia
             <span className="block text-[11px] font-medium text-ink-muted -mt-0.5">
               Kesäyrittäjät.fi
             </span>

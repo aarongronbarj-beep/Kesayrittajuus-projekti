@@ -9,9 +9,9 @@ export default function AuthLayout({
         <div className="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-full bg-brand text-2xl font-bold text-white">
           K
         </div>
-        <h1 className="text-2xl font-extrabold text-ink">Kesäyrittäjyyskoulu</h1>
+        <h1 className="text-2xl font-extrabold text-ink">Kesäyrittäjyysakatemia</h1>
         <p className="text-sm font-medium text-ink-muted">
-          Maksuton mini-kurssi kesäyrittäjyydestä · Kesäyrittäjät.fi
+          Maksuton verkkokoulutus 13–29-vuotiaille · Kesäyrittäjät.fi
         </p>
       </div>
       {children}

@@ -10,11 +10,11 @@ const poppins = Poppins({
 
 export const metadata: Metadata = {
   title: {
-    default: "Kesäyrittäjyyskoulu – oppimisympäristö",
-    template: "%s | Kesäyrittäjyyskoulu",
+    default: "Kesäyrittäjyysakatemia – oppimisympäristö",
+    template: "%s | Kesäyrittäjyysakatemia",
   },
   description:
-    "Maksuton Kesäyrittäjyyskoulu-verkkokurssi. Rakenna oma kesäyrityssuunnitelmasi vaihe vaiheelta.",
+    "Maksuton Kesäyrittäjyysakatemia-verkkokoulutus. Rakenna oma kesäyrityssuunnitelmasi vaihe vaiheelta.",
   robots: { index: false }, // oppimisympäristöä ei indeksoida
 };
 

@@ -3,13 +3,14 @@ import { createImageUrlBuilder } from "@sanity/image-url";
 import type { SanityImageSource } from "@sanity/image-url";
 import type { PortableTextBlock } from "@portabletext/react";
 
-export const isSanityConfigured = Boolean(
-  process.env.NEXT_PUBLIC_SANITY_PROJECT_ID && process.env.NEXT_PUBLIC_SANITY_DATASET,
-);
+const projectId = process.env.NEXT_PUBLIC_SANITY_PROJECT_ID;
+const dataset = process.env.NEXT_PUBLIC_SANITY_DATASET;
+
+export const isSanityConfigured = Boolean(projectId && dataset);
 
 export const sanityClient = createClient({
-  projectId: process.env.NEXT_PUBLIC_SANITY_PROJECT_ID || "placeholder",
-  dataset: process.env.NEXT_PUBLIC_SANITY_DATASET || "production",
+  projectId: projectId ?? "placeholder",
+  dataset: dataset ?? "production",
   apiVersion: "2025-01-01",
   useCdn: true,
   token: process.env.SANITY_API_READ_TOKEN,
@@ -21,18 +22,68 @@ export function urlFor(source: SanityImageSource) {
   return builder.image(source);
 }
 
-export interface CourseMaterial {
+/* ---------- Sisältölohkot ---------- */
+
+export interface VideoBlock {
+  _type: "videoBlock";
+  _key: string;
+  title: string;
+  url?: string;
+  description?: string;
+}
+
+export interface ImageBlock {
+  _type: "imageBlock";
+  _key: string;
+  image?: SanityImageSource;
+  caption?: string;
+  placeholderNote?: string;
+}
+
+export interface DownloadBlock {
+  _type: "downloadBlock";
   _key: string;
   title: string;
   description?: string;
-  url: string;
+  url?: string;
 }
 
-export interface CourseTask {
+export interface CalloutBlock {
+  _type: "calloutBlock";
   _key: string;
-  title: string;
-  instructions?: string;
+  style?: "tip" | "good" | "info";
+  title?: string;
+  body?: PortableTextBlock[];
 }
+
+export type ModuleContentBlock =
+  | PortableTextBlock
+  | VideoBlock
+  | ImageBlock
+  | DownloadBlock
+  | CalloutBlock;
+
+/* ---------- Testi ---------- */
+
+export interface QuizOption {
+  _key: string;
+  text: string;
+  correct?: boolean;
+}
+
+export interface QuizQuestion {
+  _key: string;
+  question: string;
+  options: QuizOption[];
+}
+
+export interface Quiz {
+  intro?: string;
+  questions?: QuizQuestion[];
+  outro?: string;
+}
+
+/* ---------- Moduulit ---------- */
 
 export interface CourseModuleSummary {
   _id: string;
@@ -41,8 +92,8 @@ export interface CourseModuleSummary {
   order: number;
   summary?: string;
   durationMinutes?: number;
-  taskCount: number;
-  hasVideo: boolean;
+  questionCount: number;
+  videoCount: number;
 }
 
 export interface CourseModule {
@@ -51,36 +102,42 @@ export interface CourseModule {
   slug: string;
   order: number;
   summary?: string;
+  intro?: string;
   durationMinutes?: number;
-  videoUrl?: string;
-  content?: PortableTextBlock[];
-  materials?: CourseMaterial[];
-  tasks?: CourseTask[];
+  content?: ModuleContentBlock[];
+  quiz?: Quiz;
 }
 
 export interface CourseInfo {
   title: string;
   tagline?: string;
   description?: string;
+  welcomeVideo?: { title?: string; url?: string };
+  learningOutcomes?: string[];
+  howToStudy?: string[];
   certificateTitle?: string;
   certificateText?: string;
 }
 
-const moduleSummaryFields = groq`
-  _id,
-  title,
-  "slug": slug.current,
-  order,
-  summary,
-  durationMinutes,
-  "taskCount": count(tasks),
-  "hasVideo": defined(videoUrl)
+/* ---------- Kyselyt ---------- */
+
+// Materiaalien tiedosto-URL ratkaistaan jo kyselyssä, jotta komponentit
+// saavat valmiin latauslinkin (tai undefined, jos tiedostoa ei ole vielä).
+const contentProjection = groq`
+  content[]{
+    ...,
+    _type == "downloadBlock" => { _type, _key, title, description, "url": file.asset->url }
+  }
 `;
 
 export async function getCourseInfo(): Promise<CourseInfo | null> {
   if (!isSanityConfigured) return null;
   return sanityClient.fetch(
-    groq`*[_type == "courseInfo"][0]{ title, tagline, description, certificateTitle, certificateText }`,
+    groq`*[_type == "courseInfo"][0]{
+      title, tagline, description,
+      welcomeVideo, learningOutcomes, howToStudy,
+      certificateTitle, certificateText
+    }`,
     {},
     { next: { revalidate: 60 } },
   );
@@ -89,7 +146,16 @@ export async function getCourseInfo(): Promise<CourseInfo | null> {
 export async function getModules(): Promise<CourseModuleSummary[]> {
   if (!isSanityConfigured) return [];
   return sanityClient.fetch(
-    groq`*[_type == "courseModule"] | order(order asc) { ${moduleSummaryFields} }`,
+    groq`*[_type == "courseModule"] | order(order asc) {
+      _id,
+      title,
+      "slug": slug.current,
+      order,
+      summary,
+      durationMinutes,
+      "questionCount": count(quiz.questions),
+      "videoCount": count(content[_type == "videoBlock"])
+    }`,
     {},
     { next: { revalidate: 60 } },
   );
@@ -104,11 +170,10 @@ export async function getModuleBySlug(slug: string): Promise<CourseModule | null
       "slug": slug.current,
       order,
       summary,
+      intro,
       durationMinutes,
-      videoUrl,
-      content,
-      materials[]{ _key, title, description, "url": file.asset->url },
-      tasks[]{ _key, title, instructions }
+      ${contentProjection},
+      quiz
     }`,
     { slug },
     { next: { revalidate: 60 } },

@@ -4,7 +4,7 @@ import { createNhostClient } from "@/lib/nhost/server";
 import { getCompletedModuleIds } from "@/lib/nhost/progress";
 import { getModuleBySlug, getModules } from "@/lib/sanity";
 import ModuleContent from "@/components/ModuleContent";
-import VideoEmbed from "@/components/VideoEmbed";
+import Quiz from "@/components/Quiz";
 import { markModuleComplete, unmarkModuleComplete } from "../actions";
 
 export async function generateMetadata({
@@ -38,7 +38,8 @@ export default async function ModulePage({
 
   const index = modules.findIndex((m) => m._id === courseModule._id);
   const prev = index > 0 ? modules[index - 1] : null;
-  const next = index >= 0 && index < modules.length - 1 ? modules[index + 1] : null;
+  const next =
+    index >= 0 && index < modules.length - 1 ? modules[index + 1] : null;
 
   return (
     <article className="mx-auto max-w-3xl space-y-6">
@@ -49,7 +50,7 @@ export default async function ModulePage({
         </Link>
       </nav>
 
-      {/* Moduulin otsikko */}
+      {/* Moduulin otsikko ja johdanto */}
       <header className="rounded-card bg-white p-6 sm:p-8 card-shadow">
         <p className="mb-1 text-sm font-bold uppercase tracking-wide text-brand">
           Moduuli {courseModule.order}/{modules.length}
@@ -67,78 +68,23 @@ export default async function ModulePage({
             </span>
           ) : null}
         </div>
+        {courseModule.intro ? (
+          <p className="mt-4 leading-relaxed text-ink-soft">
+            {courseModule.intro}
+          </p>
+        ) : null}
       </header>
 
-      {/* Video */}
-      {courseModule.videoUrl ? (
-        <VideoEmbed url={courseModule.videoUrl} title={courseModule.title} />
-      ) : null}
-
-      {/* Tekstisisältö */}
+      {/* Sisältö: teksti, videot, kuvat, materiaalit, infolaatikot */}
       {courseModule.content?.length ? (
         <section className="rounded-card bg-white p-6 sm:p-8 card-shadow">
           <ModuleContent value={courseModule.content} />
         </section>
       ) : null}
 
-      {/* Ladattavat materiaalit */}
-      {courseModule.materials?.length ? (
-        <section className="rounded-card bg-sand p-6 sm:p-8">
-          <h2 className="mb-4 text-lg font-bold text-ink">
-            📎 Ladattavat materiaalit
-          </h2>
-          <ul className="space-y-2">
-            {courseModule.materials.map((mat) => (
-              <li key={mat._key}>
-                <a
-                  href={`${mat.url}?dl=`}
-                  className="flex items-center gap-3 rounded-card border border-ink/10 bg-white p-3 transition hover:border-brand"
-                >
-                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-brand-soft text-brand">
-                    ⬇
-                  </span>
-                  <span className="min-w-0">
-                    <span className="block truncate font-semibold text-ink">
-                      {mat.title}
-                    </span>
-                    {mat.description ? (
-                      <span className="block truncate text-xs text-ink-muted">
-                        {mat.description}
-                      </span>
-                    ) : null}
-                  </span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        </section>
-      ) : null}
-
-      {/* Tehtävät */}
-      {courseModule.tasks?.length ? (
-        <section className="rounded-card bg-accent-soft p-6 sm:p-8">
-          <h2 className="mb-4 text-lg font-bold text-ink">✏️ Tehtävät</h2>
-          <ol className="space-y-3">
-            {courseModule.tasks.map((task, i) => (
-              <li
-                key={task._key}
-                className="rounded-card border border-accent/20 bg-white p-4"
-              >
-                <p className="font-semibold text-ink">
-                  <span className="mr-2 inline-flex h-6 w-6 items-center justify-center rounded-full bg-accent text-xs font-bold text-white">
-                    {i + 1}
-                  </span>
-                  {task.title}
-                </p>
-                {task.instructions ? (
-                  <p className="mt-2 text-sm leading-relaxed text-ink-soft">
-                    {task.instructions}
-                  </p>
-                ) : null}
-              </li>
-            ))}
-          </ol>
-        </section>
+      {/* Testaa osaamisesi */}
+      {courseModule.quiz?.questions?.length ? (
+        <Quiz quiz={courseModule.quiz} />
       ) : null}
 
       {/* Suoritusmerkintä */}

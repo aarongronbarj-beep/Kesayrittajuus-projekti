@@ -4,6 +4,8 @@ import { createNhostClient } from "@/lib/nhost/server";
 import { getCompletedModuleIds } from "@/lib/nhost/progress";
 import { getCourseInfo, getModules } from "@/lib/sanity";
 import ProgressBar from "@/components/ProgressBar";
+import VideoEmbed from "@/components/VideoEmbed";
+import Placeholder from "@/components/Placeholder";
 
 export const metadata: Metadata = { title: "Kurssin etusivu" };
 
@@ -21,18 +23,22 @@ export default async function CourseHomePage() {
   const percent = total > 0 ? (completedCount / total) * 100 : 0;
   const allDone = total > 0 && completedCount === total;
   const nextModule = modules.find((m) => !done.has(m._id));
+  const started = completedCount > 0;
 
   return (
     <div className="space-y-8">
       {/* Yhteenveto ja edistyminen */}
       <section className="rounded-card bg-white p-6 sm:p-8 card-shadow">
-        <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex flex-col gap-6 sm:flex-row sm:items-start sm:justify-between">
           <div className="max-w-xl">
             <h1 className="text-2xl font-extrabold text-ink sm:text-3xl">
-              {info?.title ?? "Kesäyrittäjyyskoulu"}
+              {info?.title ?? "Kesäyrittäjyysakatemia"}
             </h1>
+            {info?.tagline ? (
+              <p className="mt-1 font-semibold text-brand">{info.tagline}</p>
+            ) : null}
             {info?.description ? (
-              <p className="mt-2 text-sm leading-relaxed text-ink-soft">
+              <p className="mt-3 text-sm leading-relaxed text-ink-soft">
                 {info.description}
               </p>
             ) : null}
@@ -62,11 +68,55 @@ export default async function CourseHomePage() {
               href={`/kurssi/${nextModule.slug}`}
               className="inline-block rounded-pill bg-brand px-6 py-3 font-bold text-white transition hover:bg-brand-dark"
             >
-              {completedCount === 0 ? "Aloita opiskelu" : "Jatka opiskelua"} →
+              {started ? "Jatka opiskelua" : "Aloita ensimmäinen moduuli"} →
             </Link>
           ) : null}
         </div>
       </section>
+
+      {/* Tervetulovideo – näytetään vain ennen aloitusta */}
+      {!started && info?.welcomeVideo ? (
+        <section className="rounded-card bg-white p-6 sm:p-8 card-shadow">
+          <h2 className="mb-4 flex items-center gap-2 text-lg font-bold text-ink">
+            <span aria-hidden>🎥</span>
+            {info.welcomeVideo.title ?? "Tervetulovideo"}
+          </h2>
+          {info.welcomeVideo.url ? (
+            <VideoEmbed
+              url={info.welcomeVideo.url}
+              title={info.welcomeVideo.title ?? "Tervetulovideo"}
+            />
+          ) : (
+            <Placeholder
+              icon="🎬"
+              label="Tervetulovideo tulossa"
+              note="Tähän tulee kouluttajan tervetulovideo."
+            />
+          )}
+        </section>
+      ) : null}
+
+      {/* Mitä opit */}
+      {info?.learningOutcomes?.length ? (
+        <section className="rounded-card bg-white p-6 sm:p-8 card-shadow">
+          <h2 className="mb-4 text-lg font-bold text-ink">
+            Mitä opit koulutuksen aikana?
+          </h2>
+          <ul className="grid gap-2.5 sm:grid-cols-2">
+            {info.learningOutcomes.map((item) => (
+              <li key={item} className="flex items-start gap-2.5 text-sm">
+                <span
+                  className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-mint text-[11px] font-bold text-green-700"
+                  aria-hidden
+                >
+                  ✓
+                </span>
+                <span className="text-ink-soft">{item}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
 
       {/* Moduulilista */}
       <section>
@@ -100,25 +150,27 @@ export default async function CourseHomePage() {
                       {mod.title}
                     </span>
                     {mod.summary ? (
-                      <span className="mt-0.5 block truncate text-sm text-ink-muted">
+                      <span className="mt-0.5 block text-sm text-ink-muted line-clamp-2">
                         {mod.summary}
                       </span>
                     ) : null}
                     <span className="mt-1 flex flex-wrap gap-x-3 gap-y-0.5 text-xs font-medium text-ink-muted">
-                      {mod.durationMinutes ? <span>⏱ {mod.durationMinutes} min</span> : null}
-                      {mod.hasVideo ? <span>🎬 Video</span> : null}
-                      {mod.taskCount > 0 ? (
+                      {mod.durationMinutes ? (
+                        <span>⏱ {mod.durationMinutes} min</span>
+                      ) : null}
+                      {mod.videoCount > 0 ? (
                         <span>
-                          ✏️ {mod.taskCount} tehtävä{mod.taskCount > 1 ? "ä" : ""}
+                          🎬 {mod.videoCount} video{mod.videoCount > 1 ? "ta" : ""}
                         </span>
+                      ) : null}
+                      {mod.questionCount > 0 ? (
+                        <span>✅ {mod.questionCount} kysymystä</span>
                       ) : null}
                     </span>
                   </span>
                   <span
                     className={`shrink-0 rounded-pill px-3 py-1 text-xs font-bold ${
-                      isDone
-                        ? "bg-mint text-green-700"
-                        : "bg-ink/5 text-ink-muted"
+                      isDone ? "bg-mint text-green-700" : "bg-ink/5 text-ink-muted"
                     }`}
                   >
                     {isDone ? "Suoritettu" : "Kesken"}
@@ -129,6 +181,24 @@ export default async function CourseHomePage() {
           })}
         </ol>
       </section>
+
+      {/* Miten opiskelet */}
+      {info?.howToStudy?.length ? (
+        <section className="rounded-card bg-sand p-6 sm:p-8">
+          <h2 className="mb-4 text-lg font-bold text-ink">Miten opiskelet?</h2>
+          <ul className="space-y-2">
+            {info.howToStudy.map((item) => (
+              <li key={item} className="text-sm leading-relaxed text-ink-soft">
+                {item}
+              </li>
+            ))}
+          </ul>
+          <p className="mt-4 text-sm font-medium text-ink">
+            Voit edetä täysin omaan tahtiisi ja palata materiaaleihin aina
+            tarvittaessa.
+          </p>
+        </section>
+      ) : null}
     </div>
   );
 }

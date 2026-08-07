@@ -34,7 +34,7 @@ export default async function DonePage() {
           Onneksi olkoon{firstName ? `, ${firstName}` : ""}!
         </h1>
         <p className="mx-auto mt-3 max-w-md leading-relaxed text-ink-soft">
-          Olet suorittanut koko {info?.title ?? "Kesäyrittäjyyskoulun"} – kaikki{" "}
+          Olet suorittanut koko {info?.title ?? "Kesäyrittäjyysakatemian"} – kaikki{" "}
           {modules.length} moduulia on nyt tehty. Seuraava askel: laita
           suunnitelmasi käytäntöön ja aloita oma kesäyrityksesi! 🚀
         </p>
