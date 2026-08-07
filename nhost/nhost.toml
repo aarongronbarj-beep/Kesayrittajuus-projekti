@@ -15,7 +15,7 @@ version = 'v2.44.0'
 
 [[hasura.jwtSecrets]]
 type = 'HS256'
-key = '{{ secrets.NHOST_JWT_SECRET }}'
+key = '{{ secrets.CUSTOM_JWT_SECRET }}'
 
 [hasura.settings]
 corsDomain = ['*']
