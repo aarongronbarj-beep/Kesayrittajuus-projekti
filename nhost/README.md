@@ -42,11 +42,21 @@ Hasura Consolen kautta (sivupalkin ylätason "Hasura"-linkki):
    "Track this", aja.
 2. `module_progress`-taulu → Permissions-välilehti → rooli `user`:
    - insert: "With custom check" `{"user_id":{"_eq":"X-HASURA-USER-ID"}}`,
-     sarake `module_id`, column preset `user_id` = session-muuttujasta
-     `X-Hasura-User-Id`.
+     sarake `module_id`, column preset `user_id` = "from session variable",
+     arvoksi **`User-Id`** (ks. sudenkuoppa alla).
    - select: sama custom check, sarakkeet `module_id` + `completed_at`.
    - delete: sama custom check, ei sarake-/presetvaatimuksia.
    - update: ei myönnetä (jätetään X:ksi).
+
+**Sudenkuoppa – column presetin session-muuttuja:** kentän vasemmalla on
+harmaa `X-Hasura-`-etuliitelaatikko, ja Hasura liittää sen automaattisesti
+syötetyn arvon eteen. Kenttään kirjoitetaan siis vain **`User-Id`**, ei koko
+nimeä `X-Hasura-User-Id` — muuten lopputulos on
+`x-hasura-x-hasura-user-id` ja kaikki insertit kaatuvat virheeseen
+`missing session variable`. Kentän vieressä oleva vihje "e.g.
+X-Hasura-User-Id" on tältä osin harhaanjohtava. Huomaa, että select ja
+delete käyttävät JSON-ehtoa, jossa koko nimi `X-HASURA-USER-ID`
+kirjoitetaan normaalisti — vain preset-kenttä käyttäytyy näin.
 
 Jos joskus halutaan yrittää config-as-code-reittiä uudelleen (esim. Nhost
 CLI:llä `nhost link` + `nhost secret create` + `nhost project up`), tiedostot
