@@ -108,13 +108,21 @@ export interface CourseModule {
   quiz?: Quiz;
 }
 
+export interface StudyMethod {
+  _key: string;
+  title: string;
+  description?: string;
+  /** Ratkaistu suoraan kyselyssä: SVG-ikoneita ei voi ajaa kuvamuunnosten läpi. */
+  iconUrl?: string;
+}
+
 export interface CourseInfo {
   title: string;
   tagline?: string;
   description?: string;
   welcomeVideo?: { title?: string; url?: string };
   learningOutcomes?: string[];
-  howToStudy?: string[];
+  howToStudy?: StudyMethod[];
   certificateTitle?: string;
   certificateText?: string;
 }
@@ -135,7 +143,8 @@ export async function getCourseInfo(): Promise<CourseInfo | null> {
   return sanityClient.fetch(
     groq`*[_type == "courseInfo"][0]{
       title, tagline, description,
-      welcomeVideo, learningOutcomes, howToStudy,
+      welcomeVideo, learningOutcomes,
+      howToStudy[]{ _key, title, description, "iconUrl": icon.asset->url },
       certificateTitle, certificateText
     }`,
     {},

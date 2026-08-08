@@ -184,16 +184,54 @@ export default async function CourseHomePage() {
 
       {/* Miten opiskelet */}
       {info?.howToStudy?.length ? (
-        <section className="rounded-card bg-sand p-6 sm:p-8">
-          <h2 className="mb-4 text-lg font-bold text-ink">Miten opiskelet?</h2>
-          <ul className="space-y-2">
-            {info.howToStudy.map((item) => (
-              <li key={item} className="text-sm leading-relaxed text-ink-soft">
-                {item}
+        <section className="rounded-card bg-white p-6 card-shadow sm:p-8">
+          <h2 className="text-lg font-bold text-ink">Miten opiskelet?</h2>
+          <p className="mt-1 text-sm text-ink-muted">
+            Jokainen moduuli sisältää nämä neljä osaa.
+          </p>
+
+          {/* Ohuet jakoviivat ruudukon sisällä: reunat piirretään soluihin,
+              jotta viivat eivät jatku kortin ulkoreunoille. */}
+          <ul className="mt-6 grid grid-cols-1 sm:grid-cols-2">
+            {info.howToStudy.map((item, i) => (
+              <li
+                key={item._key}
+                className={`flex min-h-56 flex-col items-center justify-start gap-4 px-4 py-8 text-center border-ink/8 ${
+                  i % 2 === 0 ? "sm:border-r" : ""
+                } ${i < 2 ? "sm:border-b" : ""} ${
+                  i > 0 ? "border-t sm:border-t-0" : ""
+                }`}
+              >
+                {item.iconUrl ? (
+                  // eslint-disable-next-line @next/next/no-img-element -- SVG-ikoni, ei kuvamuunnoksia
+                  <img
+                    src={item.iconUrl}
+                    alt=""
+                    width={88}
+                    height={88}
+                    className="h-22 w-22 shrink-0"
+                  />
+                ) : (
+                  <span
+                    className="flex h-22 w-22 shrink-0 items-center justify-center rounded-full bg-sand text-2xl"
+                    aria-hidden
+                  >
+                    ✦
+                  </span>
+                )}
+                <span>
+                  <span className="block font-bold text-ink">{item.title}</span>
+                  {item.description ? (
+                    <span className="mt-1 block text-sm leading-relaxed text-ink-muted">
+                      {item.description}
+                    </span>
+                  ) : null}
+                </span>
               </li>
             ))}
           </ul>
-          <p className="mt-4 text-sm font-medium text-ink">
+
+          <p className="mt-6 rounded-card bg-sand px-5 py-4 text-center text-sm font-medium text-ink">
             Voit edetä täysin omaan tahtiisi ja palata materiaaleihin aina
             tarvittaessa.
           </p>
