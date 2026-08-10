@@ -133,17 +133,36 @@ export default async function CourseHomePage() {
                     isNext ? "border-brand ring-2 ring-brand/15" : "border-ink/5"
                   }`}
                 >
+                  {/* Aihekohtainen ikoni; tila näkyy taustavärinä ja
+                      suoritusmerkkinä. Ikoni puuttuu jos moduuleja on
+                      lisätty yli viiden – silloin näytetään numero. */}
                   <span
-                    className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full font-bold ${
+                    className={`relative flex h-10 w-10 shrink-0 items-center justify-center rounded-full font-bold ${
                       isDone
-                        ? "bg-mint text-green-700"
+                        ? "bg-mint"
                         : isNext
-                          ? "bg-brand text-white"
-                          : "bg-ink/5 text-ink-soft"
+                          ? "bg-brand-soft ring-2 ring-brand/30"
+                          : "bg-ink/5"
                     }`}
                     aria-hidden
                   >
-                    {isDone ? "✓" : mod.order}
+                    {mod.order >= 1 && mod.order <= 5 ? (
+                      // eslint-disable-next-line @next/next/no-img-element -- staattinen SVG-glyfi
+                      <img
+                        src={`/moduuli-ikonit/${mod.order}.svg`}
+                        alt=""
+                        width={22}
+                        height={22}
+                        className="h-[22px] w-[22px]"
+                      />
+                    ) : (
+                      <span className="text-ink-soft">{mod.order}</span>
+                    )}
+                    {isDone ? (
+                      <span className="absolute -bottom-0.5 -right-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-green-600 text-[9px] font-bold text-white ring-2 ring-white">
+                        ✓
+                      </span>
+                    ) : null}
                   </span>
                   <span className="min-w-0 flex-1">
                     <span className="block font-semibold text-ink">
@@ -155,6 +174,7 @@ export default async function CourseHomePage() {
                       </span>
                     ) : null}
                     <span className="mt-1 flex flex-wrap gap-x-3 gap-y-0.5 text-xs font-medium text-ink-muted">
+                      <span className="text-ink-soft">Moduuli {mod.order}</span>
                       {mod.durationMinutes ? (
                         <span>⏱ {mod.durationMinutes} min</span>
                       ) : null}
