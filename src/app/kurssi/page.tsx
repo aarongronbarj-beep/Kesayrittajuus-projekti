@@ -137,7 +137,7 @@ export default async function CourseHomePage() {
                       suoritusmerkkinä. Ikoni puuttuu jos moduuleja on
                       lisätty yli viiden – silloin näytetään numero. */}
                   <span
-                    className={`relative flex h-10 w-10 shrink-0 items-center justify-center rounded-full font-bold ${
+                    className={`relative flex h-12 w-12 shrink-0 items-center justify-center rounded-full font-bold ${
                       isDone
                         ? "bg-mint"
                         : isNext
@@ -151,15 +151,15 @@ export default async function CourseHomePage() {
                       <img
                         src={`/moduuli-ikonit/${mod.order}.svg`}
                         alt=""
-                        width={22}
-                        height={22}
-                        className="h-[22px] w-[22px]"
+                        width={28}
+                        height={28}
+                        className="h-7 w-7"
                       />
                     ) : (
                       <span className="text-ink-soft">{mod.order}</span>
                     )}
                     {isDone ? (
-                      <span className="absolute -bottom-0.5 -right-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-green-600 text-[9px] font-bold text-white ring-2 ring-white">
+                      <span className="absolute -bottom-0.5 -right-0.5 flex h-5 w-5 items-center justify-center rounded-full bg-green-600 text-[10px] font-bold text-white ring-2 ring-white">
                         ✓
                       </span>
                     ) : null}
