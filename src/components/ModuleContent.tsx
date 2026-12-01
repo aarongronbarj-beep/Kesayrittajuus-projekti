@@ -123,44 +123,84 @@ function ContentImage({ value }: { value: ImageBlock }) {
   );
 }
 
-function Download({ value }: { value: DownloadBlock }) {
-  const hasFile = Boolean(value.url);
+const FILE_TYPES: Record<string, { label: string; color: string }> = {
+  xlsx: { label: "Excel", color: "bg-green-700" },
+  xls: { label: "Excel", color: "bg-green-700" },
+  docx: { label: "Word", color: "bg-blue-700" },
+  doc: { label: "Word", color: "bg-blue-700" },
+  pdf: { label: "PDF", color: "bg-red-700" },
+  pptx: { label: "PowerPoint", color: "bg-orange-700" },
+};
 
-  const inner = (
-    <>
-      <span
-        className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-lg ${
-          hasFile ? "bg-brand-soft text-brand" : "bg-ink/5 text-ink-muted"
-        }`}
-        aria-hidden
-      >
-        {hasFile ? "⬇" : "📄"}
-      </span>
-      <span className="min-w-0 flex-1">
-        <span className="block font-semibold text-ink">{value.title}</span>
-        <span className="block text-xs text-ink-muted">
-          {hasFile
-            ? (value.description ?? "Lataa tiedosto")
-            : "Materiaali lisätään pian"}
-        </span>
-      </span>
-    </>
+function formatSize(bytes?: number) {
+  if (!bytes) return null;
+  return bytes < 1024 * 1024
+    ? `${Math.max(1, Math.round(bytes / 1024))} kt`
+    : `${(bytes / 1024 / 1024).toFixed(1).replace(".", ",")} Mt`;
+}
+
+function DownloadIcon({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.2}
+      strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden>
+      <path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14" />
+    </svg>
   );
+}
 
-  if (!hasFile) {
+function Download({ value }: { value: DownloadBlock }) {
+  const ext = value.extension?.toLowerCase();
+  const type = ext ? FILE_TYPES[ext] : undefined;
+
+  if (!value.url) {
     return (
-      <div className="my-4 flex items-center gap-3 rounded-card border-2 border-dashed border-ink/15 bg-sand p-4">
-        {inner}
+      <div className="my-6 flex items-center gap-4 rounded-card border-2 border-dashed border-ink/15 bg-sand p-4">
+        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-ink/5 text-xl" aria-hidden>
+          📄
+        </span>
+        <span className="min-w-0 flex-1">
+          <span className="block font-semibold text-ink">{value.title}</span>
+          <span className="block text-xs text-ink-muted">Materiaali lisätään pian</span>
+        </span>
       </div>
     );
   }
 
+  const meta = [type?.label ?? ext?.toUpperCase(), formatSize(value.size)]
+    .filter(Boolean)
+    .join(" · ");
+
   return (
     <a
       href={`${value.url}?dl=`}
-      className="my-4 flex items-center gap-3 rounded-card border border-ink/10 bg-white p-4 transition hover:border-brand hover:shadow-sm"
+      download
+      className="group my-6 flex flex-col gap-4 rounded-card border-2 border-brand/25 bg-brand-soft p-4 transition hover:border-brand hover:shadow-md sm:flex-row sm:items-center"
     >
-      {inner}
+      {/* Tiedostokuvake ja tyyppimerkki */}
+      <span className="relative flex h-14 w-12 shrink-0 items-end justify-center self-start rounded-lg border-2 border-brand/30 bg-white pb-1.5 sm:self-center" aria-hidden>
+        <DownloadIcon className="absolute top-2 h-5 w-5 text-brand" />
+        {ext ? (
+          <span className={`rounded px-1 text-[0.6rem] font-bold uppercase leading-4 text-white ${type?.color ?? "bg-ink-soft"}`}>
+            {ext}
+          </span>
+        ) : null}
+      </span>
+
+      <span className="min-w-0 flex-1">
+        <span className="mb-0.5 block text-xs font-bold uppercase tracking-wide text-brand">
+          Ladattava materiaali
+        </span>
+        <span className="block font-bold text-ink">{value.title}</span>
+        {value.description ? (
+          <span className="block text-sm text-ink-soft">{value.description}</span>
+        ) : null}
+        {meta ? <span className="mt-1 block text-xs text-ink-muted">{meta}</span> : null}
+      </span>
+
+      <span className="inline-flex shrink-0 items-center justify-center gap-2 rounded-pill bg-brand px-5 py-2.5 text-sm font-bold text-white transition group-hover:bg-brand-dark">
+        <DownloadIcon className="h-4 w-4" />
+        Lataa
+      </span>
     </a>
   );
 }

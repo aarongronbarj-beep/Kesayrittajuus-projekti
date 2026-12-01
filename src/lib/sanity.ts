@@ -46,6 +46,9 @@ export interface DownloadBlock {
   title: string;
   description?: string;
   url?: string;
+  /** Tiedostopääte (xlsx, docx, pdf…) ja koko tavuina, ratkaistu kyselyssä. */
+  extension?: string;
+  size?: number;
 }
 
 export interface CalloutBlock {
@@ -165,7 +168,12 @@ export interface CourseInfo {
 // saavat valmiin latauslinkin (tai undefined, jos tiedostoa ei ole vielä).
 const blockProjection = groq`{
     ...,
-    _type == "downloadBlock" => { _type, _key, title, description, "url": file.asset->url }
+    _type == "downloadBlock" => {
+      _type, _key, title, description,
+      "url": file.asset->url,
+      "extension": file.asset->extension,
+      "size": file.asset->size
+    }
   }`;
 const contentProjection = groq`
   content[]${blockProjection},
