@@ -1,0 +1,3050 @@
+{
+ "mutations": [
+  {
+   "patch": {
+    "id": "module-4",
+    "set": {
+     "summary": "Opit, millä eri tavoilla voit aloittaa kesäyrittäjänä ja miten huolehdit toimintasi raha-asioista.",
+     "intro": "Tervetuloa moduuliin! 🚀 Olet jo kehittänyt liikeideaasi ja miettinyt tuotteesi tai palvelusi hintaa. Seuraavaksi selvitetään, miten pääset aloittamaan kesäyrittäjyyden käytännössä. Tässä moduulissa opit, millä eri tavoilla voit aloittaa kesäyrittäjänä ja miten huolehdit toimintasi raha-asioista.",
+     "content": [
+      {
+       "_type": "block",
+       "_key": "b1",
+       "style": "h2",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s2",
+         "text": "Yrityksen perustaminen – mikä on Y-tunnus?",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b3",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s4",
+         "text": "Kun perustat oman yrityksen, aloitat yritystoiminnan ja saat sille Y-tunnuksen eli yritys- ja yhteisötunnuksen. Se on yrityksen oma tunnistenumero, jonka avulla yritys voidaan tunnistaa.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b5",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s6",
+         "text": "Y-tunnus näyttää esimerkiksi tältä: ",
+         "marks": []
+        },
+        {
+         "_type": "span",
+         "_key": "s7",
+         "text": "1234567-8",
+         "marks": [
+          "strong"
+         ]
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b8",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s9",
+         "text": "Y-tunnusta käytetään esimerkiksi yrityksen laskutuksessa ja virallisessa asioinnissa. Voit hakea Y-tunnuksen OmaVerossa tai YTJ-palvelussa.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "calloutBlock",
+       "_key": "c10",
+       "style": "good",
+       "body": [
+        {
+         "_type": "block",
+         "_key": "b11",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s12",
+           "text": "Kesäyrittäjyyttä voi kokeilla kevyesti eri tavoilla. Seuraavaksi tutustut kolmeen vaihtoehtoon ja voit miettiä, mikä niistä sopii sinulle parhaiten.",
+           "marks": []
+          }
+         ]
+        }
+       ],
+       "title": "Voit aloittaa kesäyrittäjyyden myös ilman oman yrityksen perustamista ja Y-tunnusta"
+      },
+      {
+       "_type": "block",
+       "_key": "b13",
+       "style": "h2",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s14",
+         "text": "Kolme tapaa aloittaa kesäyrittäjänä",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b15",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s16",
+         "text": "Kesäyrittäjänä voit toimia eri tavoilla. Sopivin vaihtoehto riippuu esimerkiksi siitä, mitä myyt, kenelle myyt ja kuinka paljon aiot tehdä töitä.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b17",
+       "style": "h3",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s18",
+         "text": "1. Oman verokortin kautta – muu tulonhankkimistoiminta",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b19",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s20",
+         "text": "Voit aloittaa pienimuotoisen kesäyrittäjyyden ilman omaa Y-tunnusta tai laskutuspalvelua.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b21",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s22",
+         "text": "Tällöin myyt tuotteitasi tai palveluitasi yksityishenkilönä. Pidät itse kirjaa kaikista saamistasi tuloista ja toimintaan liittyvistä menoista sekä säilytät kuitit.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b23",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s24",
+         "text": "Ilmoitat tulot ja menot omassa henkilökohtaisessa veroilmoituksessasi.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b25",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s26",
+         "text": "Tämä vaihtoehto sopii erityisesti satunnaiseen ja pienimuotoiseen kesäyrittäjyyden kokeiluun, kun toiminta ei täytä elinkeinotoiminnan tunnusmerkkejä.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b27",
+       "style": "h3",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s28",
+         "text": "2. Kevytyrittäjyys – laskutuspalvelun kautta",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b29",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s30",
+         "text": "Kevytyrittäjänä voit myydä omaa osaamistasi ilman, että perustat omaa toiminimeä.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b31",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s32",
+         "text": "Rekisteröidyt laskutuspalveluun, kuten Eezyyn, Omapajaan tai UKKO.fi-palveluun, ja täytät palveluun omat tietosi sekä lisäät sinne verokorttisi.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b33",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s34",
+         "text": "Kun olet tehnyt työn asiakkaalle, laskutuspalvelu lähettää laskun puolestasi ja hoitaa sovitut maksamiseen ja verotukseen liittyvät asiat.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b35",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s36",
+         "text": "Esimerkiksi jos teet asiakkaalle valokuvauskeikan, voit laskuttaa työstä laskutuspalvelun kautta.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b37",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s38",
+         "text": "Laskutuspalvelu veloittaa käytöstään palvelumaksun. Tarkista myös palvelun ikärajat ja ehdot.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b39",
+       "style": "h3",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s40",
+         "text": "3. Oma toiminimi – oma Y-tunnus",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b41",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s42",
+         "text": "Toiminimi on yksi helpoimmista tavoista perustaa oma yritys.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b43",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s44",
+         "text": "Kun perustat toiminimen, saat oman Y-tunnuksen ja voit laskuttaa asiakkaitasi suoraan. Vastaat itse yrityksesi taloudesta, kirjanpidosta ja veroasioista.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b45",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s46",
+         "text": "Toiminimen perustaminen vaatii hieman enemmän selvittelyä ja vastuuta kuin toimiminen ilman Y-tunnusta tai laskutuspalvelun käyttäminen. Alle 18-vuotias tarvitsee perustamiseen huoltajansa suostumuksen.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b47",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s48",
+         "text": "Toiminimi voi olla hyvä vaihtoehto, jos aiot harjoittaa yritystoimintaa säännöllisesti tai jatkaa sitä myös kesän jälkeen.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "calloutBlock",
+       "_key": "c49",
+       "style": "tip",
+       "body": [
+        {
+         "_type": "block",
+         "_key": "b50",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s51",
+           "text": "Jos olet vasta aloittamassa etkä vielä tiedä, kuinka paljon tai kuinka pitkään aiot tehdä yritystoimintaa, kannattaa valita mahdollisimman helppo tapa kokeilla omaa ideaasi. Voit aloittaa esimerkiksi pienimuotoisena muuna tulonhankkimistoimintana ilman Y-tunnusta tai hyödyntää laskutuspalvelua ja perustaa myöhemmin oman toiminimen.",
+           "marks": []
+          }
+         ]
+        },
+        {
+         "_type": "block",
+         "_key": "b52",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s53",
+           "text": "Voit pyytää sopivan toimintatavan valintaan apua kesäyrittäjyysvalmentajalta.",
+           "marks": []
+          }
+         ]
+        }
+       ],
+       "title": "Muista tämä!"
+      },
+      {
+       "_type": "videoBlock",
+       "_key": "v54",
+       "title": "Video – Kolme tapaa aloittaa kesäyrittäjänä"
+      },
+      {
+       "_type": "block",
+       "_key": "b55",
+       "style": "h2",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s56",
+         "text": "Miten asiakkaasi maksaa?",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b57",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s58",
+         "text": "Kun asiakas ostaa tuotteesi tai palvelusi, sinun täytyy sopia, miten hän maksaa ostoksensa.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b59",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s60",
+         "text": "Yleisiä maksutapoja ovat esimerkiksi:",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b61",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s62",
+         "text": "Lasku",
+         "marks": [
+          "strong"
+         ]
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b63",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s64",
+         "text": "Käteinen",
+         "marks": [
+          "strong"
+         ]
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b65",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s66",
+         "text": "Mobiilimaksu",
+         "marks": [
+          "strong"
+         ]
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b67",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s68",
+         "text": "Korttikone",
+         "marks": [
+          "strong"
+         ]
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b69",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s70",
+         "text": "Valitse maksutapa, joka sopii toimintaasi ja on helppo myös asiakkaalle.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b71",
+       "style": "h3",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s72",
+         "text": "Mitä eroa on laskulla ja kuitilla?",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b73",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s74",
+         "text": "Lasku",
+         "marks": [
+          "strong"
+         ]
+        },
+        {
+         "_type": "span",
+         "_key": "s75",
+         "text": " on maksupyyntö, jonka lähetät asiakkaalle. Laskussa kerrotaan esimerkiksi:",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b76",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s77",
+         "text": "Mitä asiakas on ostanut.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b78",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s79",
+         "text": "Paljonko ostos maksaa.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b80",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s81",
+         "text": "Kenelle maksu suoritetaan.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b82",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s83",
+         "text": "Milloin maksu pitää maksaa.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b84",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s85",
+         "text": "Kuitti",
+         "marks": [
+          "strong"
+         ]
+        },
+        {
+         "_type": "span",
+         "_key": "s86",
+         "text": " on tosite siitä, että ostos on maksettu.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b87",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s88",
+         "text": "Esimerkiksi jos asiakas ostaa sinulta 15 eurolla koruja ja maksaa käteisellä, annat hänelle kuitin ostoksesta.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b89",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s90",
+         "text": "Jos käytät laskutuspalvelua, voit laatia laskun palvelun kautta. Jos toimit omalla toiminimellä, voit laatia laskun itse tai käyttää laskutusohjelmaa.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "calloutBlock",
+       "_key": "c91",
+       "style": "tip",
+       "body": [
+        {
+         "_type": "block",
+         "_key": "b92",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s93",
+           "text": "Säilytä myös itse kaikki toimintaasi liittyvät kuitit ja muut tositteet. Niiden avulla pystyt seuraamaan, mistä rahaa tulee ja mihin sitä kuluu.",
+           "marks": []
+          }
+         ]
+        }
+       ],
+       "title": "Muista tämä!"
+      },
+      {
+       "_type": "block",
+       "_key": "b94",
+       "style": "h2",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s95",
+         "text": "Kirjanpito – tiedä, paljonko tienaat",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b96",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s97",
+         "text": "Kirjanpito saattaa kuulostaa monimutkaiselta, mutta sen perusajatus on yksinkertainen. Sinun täytyy tietää, paljonko rahaa saat ja paljonko käytät toimintaasi. Näin näet, kannattaako kesäyrityksesi ja paljonko rahaa sinulle jää.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b98",
+       "style": "h3",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s99",
+         "text": "Esimerkki: Kesäyrittäjän tulot ja menot",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b100",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s101",
+         "text": "Olet myynyt kesän aikana itse tekemiäsi koruja.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "tableBlock",
+       "_key": "t106",
+       "hasHeader": true,
+       "hasFooter": true,
+       "rows": [
+        {
+         "_key": "r102",
+         "cells": [
+          "",
+          "Summa"
+         ]
+        },
+        {
+         "_key": "r103",
+         "cells": [
+          "Myyntitulot",
+          "300 €"
+         ]
+        },
+        {
+         "_key": "r104",
+         "cells": [
+          "Materiaalit ja tarvikkeet",
+          "80 €"
+         ]
+        },
+        {
+         "_key": "r105",
+         "cells": [
+          "Tulos ennen veroja",
+          "220 €"
+         ]
+        }
+       ],
+       "numericColumns": [
+        1
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b107",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s108",
+         "text": "Laskelma on yksinkertainen: ",
+         "marks": []
+        },
+        {
+         "_type": "span",
+         "_key": "s109",
+         "text": "300 € − 80 € = 220 €",
+         "marks": [
+          "strong"
+         ]
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b110",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s111",
+         "text": "Olet siis saanut myynnistä 300 euroa ja käyttänyt tarvikkeisiin 80 euroa. Sinulle jää 220 euroa ennen mahdollisia veroja ja muita maksuja.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b112",
+       "style": "h3",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s113",
+         "text": "Miten pidät kirjaa tuloista ja menoista?",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b114",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s115",
+         "text": "Voit aloittaa yksinkertaisella taulukolla, johon merkitset jokaisen tulon ja menon.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "tableBlock",
+       "_key": "t122",
+       "hasHeader": true,
+       "hasFooter": true,
+       "rows": [
+        {
+         "_key": "r116",
+         "cells": [
+          "Päivämäärä",
+          "Mitä tapahtui?",
+          "Tulot",
+          "Menot"
+         ]
+        },
+        {
+         "_key": "r117",
+         "cells": [
+          "3.6.",
+          "Ostin korutarvikkeita",
+          "",
+          "40 €"
+         ]
+        },
+        {
+         "_key": "r118",
+         "cells": [
+          "5.6.",
+          "Myin kaksi korua",
+          "30 €",
+          ""
+         ]
+        },
+        {
+         "_key": "r119",
+         "cells": [
+          "8.6.",
+          "Myin neljä korua",
+          "60 €",
+          ""
+         ]
+        },
+        {
+         "_key": "r120",
+         "cells": [
+          "10.6.",
+          "Ostin lisää tarvikkeita",
+          "",
+          "20 €"
+         ]
+        },
+        {
+         "_key": "r121",
+         "cells": [
+          "Yhteensä",
+          "",
+          "90 €",
+          "60 €"
+         ]
+        }
+       ],
+       "numericColumns": [
+        2,
+        3
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b123",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s124",
+         "text": "Tässä esimerkissä sinulle on jäänyt 30 euroa ennen veroja ja muita mahdollisia maksuja.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "calloutBlock",
+       "_key": "c125",
+       "style": "tip",
+       "body": [
+        {
+         "_type": "block",
+         "_key": "b126",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s127",
+           "text": "Merkitse kaikki tulot ja menot muistiin.",
+           "marks": []
+          }
+         ],
+         "listItem": "bullet",
+         "level": 1
+        },
+        {
+         "_type": "block",
+         "_key": "b128",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s129",
+           "text": "Säilytä ostokuitit ja myyntitositteet.",
+           "marks": []
+          }
+         ],
+         "listItem": "bullet",
+         "level": 1
+        },
+        {
+         "_type": "block",
+         "_key": "b130",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s131",
+           "text": "Älä sekoita kesäyrityksesi rahoja omiin henkilökohtaisiin menoihisi.",
+           "marks": []
+          }
+         ],
+         "listItem": "bullet",
+         "level": 1
+        },
+        {
+         "_type": "block",
+         "_key": "b132",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s133",
+           "text": "Tarkista säännöllisesti, paljonko olet tienannut.",
+           "marks": []
+          }
+         ],
+         "listItem": "bullet",
+         "level": 1
+        }
+       ],
+       "title": "Muista nämä asiat"
+      },
+      {
+       "_type": "block",
+       "_key": "b134",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s135",
+         "text": "Jos toimit ilman Y-tunnusta, tarvitset tiedot henkilökohtaista verotustasi varten. Jos perustat toiminimen, sinun täytyy lisäksi huolehtia yrityksen lakisääteisestä kirjanpidosta.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "downloadBlock",
+       "_key": "d136",
+       "title": "Lataa kesäyrittäjän kirjanpitotaulukko",
+       "description": "Seuraa tulojasi ja menojasi helposti"
+      },
+      {
+       "_type": "videoBlock",
+       "_key": "v137",
+       "title": "Video – Näin seuraat kesäyrityksesi tuloja ja menoja"
+      },
+      {
+       "_type": "block",
+       "_key": "b138",
+       "style": "h2",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s139",
+         "text": "Entä verot ja vakuutukset?",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b140",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s141",
+         "text": "Kesäyrittäjänä sinun ei tarvitse olla veroasioiden asiantuntija, mutta muutama perusasia kannattaa tietää.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b142",
+       "style": "h3",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s143",
+         "text": "1. Verotus – mitä vero tarkoittaa?",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b144",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s145",
+         "text": "Vero on rahaa, jota maksetaan yhteiskunnalle esimerkiksi ansaituista tuloista.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b146",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s147",
+         "text": "Myös kesäyrittäjyydestä saadut tulot voivat olla veronalaisia. Se, miten verot hoidetaan, riippuu siitä, millä tavalla toimit.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b148",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s149",
+         "text": "Jos toimit ilman Y-tunnusta:",
+         "marks": [
+          "strong"
+         ]
+        },
+        {
+         "_type": "span",
+         "_key": "s150",
+         "text": " Pidät kirjaa tuloistasi ja menoistasi sekä ilmoitat tulot ja vähennyskelpoiset menot henkilökohtaisessa veroilmoituksessasi. Verokortti ei yksin hoida näiden myyntitulojen verotusta.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b151",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s152",
+         "text": "Jos käytät laskutuspalvelua:",
+         "marks": [
+          "strong"
+         ]
+        },
+        {
+         "_type": "span",
+         "_key": "s153",
+         "text": " Lisäät palveluun verokorttisi. Laskutuspalvelu hoitaa verojen ennakonpidätyksen eli verot.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b154",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s155",
+         "text": "Jos sinulla on oma toiminimi:",
+         "marks": [
+          "strong"
+         ]
+        },
+        {
+         "_type": "span",
+         "_key": "s156",
+         "text": " Huolehdit yritystoimintasi veroista ja veroilmoituksista. Toiminimiyrittäjä maksaa ennakkoveroa arvioidun yritystuloksen perusteella.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "calloutBlock",
+       "_key": "c157",
+       "style": "info",
+       "body": [
+        {
+         "_type": "block",
+         "_key": "b158",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s159",
+           "text": "Vaikka ansaitsisit vain vähän rahaa, tulot täytyy ilmoittaa oikein. Verojen määrä riippuu omasta tilanteestasi ja tuloistasi.",
+           "marks": []
+          }
+         ]
+        }
+       ],
+       "title": "Hyvä tietää!"
+      },
+      {
+       "_type": "block",
+       "_key": "b160",
+       "style": "h3",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s161",
+         "text": "2. Arvonlisävero eli ALV",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b162",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s163",
+         "text": "Arvonlisävero (ALV) on kulutusvero, joka lisätään tuotteen tai palvelun myyntihintaan ja jonka kuluttaja maksaa. Myyjä kerää arvonlisäveron asiakkaalta ja tilittää sen valtiolle.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b164",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s165",
+         "text": "Miten ALV liittyy kesäyrittäjyyteen?",
+         "marks": [
+          "strong"
+         ]
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b166",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s167",
+         "text": "Jos toimit ilman Y-tunnusta:",
+         "marks": [
+          "strong"
+         ]
+        },
+        {
+         "_type": "span",
+         "_key": "s168",
+         "text": " Kun kyse on pienimuotoisesta muusta tulonhankkimistoiminnasta, et lisää myyntihintoihisi arvonlisäveroa.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b169",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s170",
+         "text": "Jos käytät laskutuspalvelua:",
+         "marks": [
+          "strong"
+         ]
+        },
+        {
+         "_type": "span",
+         "_key": "s171",
+         "text": " Laskutuspalvelu lisää laskuun arvonlisäveron automaattisesti ja huolehtii sen tilittämisestä valtiolle.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b172",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s173",
+         "text": "Jos sinulla on oma toiminimi:",
+         "marks": [
+          "strong"
+         ]
+        },
+        {
+         "_type": "span",
+         "_key": "s174",
+         "text": " Sinun täytyy selvittää, pitääkö sinun liittyä arvonlisäverorekisteriin. Jos liikevaihtosi ylittää 20 000 euroa kalenterivuodessa, sinun täytyy rekisteröityä arvonlisäverovelvolliseksi.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b175",
+       "style": "h3",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s176",
+         "text": "3. Vakuutukset – miksi niitä tarvitaan?",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b177",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s178",
+         "text": "Vakuutus auttaa tilanteissa, joissa tapahtuu vahinko tai tapaturma.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b179",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s180",
+         "text": "Esimerkiksi jos käyt asiakkaan kotona siivoamassa ja vahingossa rikot kalliin esineen, vastuuvakuutus voi korvata vahingon vakuutusehtojen mukaisesti.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b181",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s182",
+         "text": "Vakuutusten tarve riippuu siitä, millaista työtä teet.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b183",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s184",
+         "text": "Yrittäjän eläkevakuutus eli YEL voi tulla pakolliseksi, jos yrittäjä on vähintään 18-vuotias ja muut vakuuttamisen ehdot täyttyvät. Lyhyessä kesäyrittäjyyden kokeilussa YEL ei yleensä tule ajankohtaiseksi, jos toiminta kestää alle neljä kuukautta.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b185",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s186",
+         "text": "Jos käytät laskutuspalvelua, tarkista, mitä vakuutuksia palveluun kuuluu.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "calloutBlock",
+       "_key": "c187",
+       "style": "tip",
+       "body": [
+        {
+         "_type": "block",
+         "_key": "b188",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s189",
+           "text": "Sinun ei tarvitse selvittää kaikkia veroihin ja vakuutuksiin liittyviä asioita yksin. Voit pyytää apua kesäyrittäjyysvalmentajalta tai huoltajaltasi.",
+           "marks": []
+          }
+         ]
+        },
+        {
+         "_type": "block",
+         "_key": "b190",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s191",
+           "text": "Lisätietoja löydät myös osoitteista www.vero.fi ja www.suomi.fi.",
+           "marks": []
+          }
+         ]
+        }
+       ],
+       "title": "Muista tämä!"
+      },
+      {
+       "_type": "block",
+       "_key": "b192",
+       "style": "h2",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s193",
+         "text": "Tehtävä – Valmistaudu aloittamaan",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b194",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s195",
+         "text": "Nyt on aika miettiä, miten oma kesäyrittäjyytesi voisi toimia käytännössä.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "calloutBlock",
+       "_key": "c196",
+       "style": "task",
+       "body": [
+        {
+         "_type": "block",
+         "_key": "b197",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s198",
+           "text": "1. Millä tavalla aiot aloittaa kesäyrittäjänä?",
+           "marks": [
+            "strong"
+           ]
+          }
+         ]
+        },
+        {
+         "_type": "block",
+         "_key": "b199",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s200",
+           "text": "Muu tulonhankkimistoiminta ilman Y-tunnusta",
+           "marks": []
+          }
+         ],
+         "listItem": "bullet",
+         "level": 1
+        },
+        {
+         "_type": "block",
+         "_key": "b201",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s202",
+           "text": "Kevytyrittäjyys laskutuspalvelun kautta",
+           "marks": []
+          }
+         ],
+         "listItem": "bullet",
+         "level": 1
+        },
+        {
+         "_type": "block",
+         "_key": "b203",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s204",
+           "text": "Oma toiminimi",
+           "marks": []
+          }
+         ],
+         "listItem": "bullet",
+         "level": 1
+        },
+        {
+         "_type": "block",
+         "_key": "b205",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s206",
+           "text": "2. Miten asiakkaasi maksavat sinulle?",
+           "marks": [
+            "strong"
+           ]
+          },
+          {
+           "_type": "span",
+           "_key": "s207",
+           "text": " Mieti, käytätkö esimerkiksi laskutusta, käteistä tai mobiilimaksua.",
+           "marks": []
+          }
+         ]
+        },
+        {
+         "_type": "block",
+         "_key": "b208",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s209",
+           "text": "3. Miten aiot seurata tulojasi ja menojasi?",
+           "marks": [
+            "strong"
+           ]
+          },
+          {
+           "_type": "span",
+           "_key": "s210",
+           "text": " Voit esimerkiksi käyttää kesäyrittäjän kirjanpitotaulukkoa.",
+           "marks": []
+          }
+         ]
+        },
+        {
+         "_type": "block",
+         "_key": "b211",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s212",
+           "text": "Kirjoita vastauksesi omaan liiketoimintasuunnitelmaasi.",
+           "marks": []
+          }
+         ]
+        }
+       ],
+       "title": "Vastaa seuraaviin kysymyksiin"
+      }
+     ],
+     "quiz": {
+      "intro": "Vastaa moduulin lopuksi viiteen kysymykseen.",
+      "outro": "Hienoa, olet jo lähellä kesäyrittäjyyden aloittamista! 🎉 Nyt tiedät, mikä Y-tunnus on, millä eri tavoilla voit aloittaa kesäyrittäjänä ja miten huolehdit toimintasi raha-asioista. Sinun ei tarvitse osata kaikkea heti – monet asiat oppii parhaiten tekemällä. Seuraavassa moduulissa päästään myynnin pariin! Opit, miten löydät ensimmäiset asiakkaasi, kerrot tuotteestasi tai palvelustasi ja pääset tekemään ensimmäiset kauppasi.",
+      "questions": [
+       {
+        "_key": "q1",
+        "question": "Mikä on Y-tunnus?",
+        "options": [
+         {
+          "_key": "q1a",
+          "text": "Yrityksen oma tunnistenumero.",
+          "correct": true
+         },
+         {
+          "_key": "q1b",
+          "text": "Yrittäjän henkilökohtainen verokortti."
+         },
+         {
+          "_key": "q1c",
+          "text": "Yrityksen pankkitilin numero."
+         }
+        ]
+       },
+       {
+        "_key": "q2",
+        "question": "Voiko kesäyrittäjyyden aloittaa ilman omaa Y-tunnusta?",
+        "options": [
+         {
+          "_key": "q2a",
+          "text": "Ei koskaan."
+         },
+         {
+          "_key": "q2b",
+          "text": "Kyllä, esimerkiksi pienimuotoisena muuna tulonhankkimistoimintana tai laskutuspalvelun kautta.",
+          "correct": true
+         },
+         {
+          "_key": "q2c",
+          "text": "Vain jos ei saa yhtään asiakasta."
+         }
+        ]
+       },
+       {
+        "_key": "q3",
+        "question": "Mitä laskutuspalvelu tekee?",
+        "options": [
+         {
+          "_key": "q3a",
+          "text": "Etsii automaattisesti asiakkaita."
+         },
+         {
+          "_key": "q3b",
+          "text": "Lähettää laskuja asiakkaillesi ja hoitaa sovittuja maksamiseen liittyviä asioita.",
+          "correct": true
+         },
+         {
+          "_key": "q3c",
+          "text": "Maksaa sinulle palkkaa, vaikka et tekisi töitä."
+         }
+        ]
+       },
+       {
+        "_key": "q4",
+        "question": "Mitä kirjanpidossa seurataan?",
+        "options": [
+         {
+          "_key": "q4a",
+          "text": "Yritystoiminnan tuloja ja menoja.",
+          "correct": true
+         },
+         {
+          "_key": "q4b",
+          "text": "Vain asiakkaiden määrää."
+         },
+         {
+          "_key": "q4c",
+          "text": "Sosiaalisen median seuraajia."
+         }
+        ]
+       },
+       {
+        "_key": "q5",
+        "question": "Olet myynyt tuotteita 200 eurolla ja käyttänyt tarvikkeisiin 50 euroa. Paljonko sinulle jää ennen veroja ja muita maksuja?",
+        "options": [
+         {
+          "_key": "q5a",
+          "text": "250 €"
+         },
+         {
+          "_key": "q5b",
+          "text": "150 €",
+          "correct": true
+         },
+         {
+          "_key": "q5c",
+          "text": "50 €"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "patch": {
+    "id": "module-5",
+    "set": {
+     "summary": "Opit löytämään ensimmäiset asiakkaasi, markkinoimaan osaamistasi ja onnistumaan myynnissä.",
+     "intro": "Tervetuloa Kesäyrittäjyysakatemian viimeiseen moduuliin! 🚀 Olet jo kehittänyt liikeideaasi, miettinyt hinnoittelua ja tutustunut kesäyrittäjyyden aloittamiseen. Nyt on aika ottaa seuraava askel: löytää ensimmäiset asiakkaasi ja päästä tekemään kauppaa! Tässä moduulissa opit, miten löydät asiakkaita, markkinoit omaa osaamistasi ja onnistut myynnissä.",
+     "content": [
+      {
+       "_type": "block",
+       "_key": "b213",
+       "style": "h2",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s214",
+         "text": "1. Mistä löydät ensimmäiset asiakkaasi?",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b215",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s216",
+         "text": "Asiakkaat eivät yleensä löydä uutta yritystä itsestään. Sinun täytyy kertoa ihmisille, mitä tarjoat!",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b217",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s218",
+         "text": "Hyvä uutinen on, että ensimmäiset asiakkaat löytyvät usein yllättävän läheltä.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b219",
+       "style": "h3",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s220",
+         "text": "Aloita esimerkiksi näistä",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b221",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s222",
+         "text": "Omat verkostot:",
+         "marks": [
+          "strong"
+         ]
+        },
+        {
+         "_type": "span",
+         "_key": "s223",
+         "text": " Kerro liikeideastasi perheelle, ystäville, sukulaisille ja tuttaville.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b224",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s225",
+         "text": "Sosiaalinen media:",
+         "marks": [
+          "strong"
+         ]
+        },
+        {
+         "_type": "span",
+         "_key": "s226",
+         "text": " Esittele tuotteitasi tai palveluitasi esimerkiksi Instagramissa, TikTokissa tai paikallisissa Facebook-ryhmissä.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b227",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s228",
+         "text": "Oma asuinalue:",
+         "marks": [
+          "strong"
+         ]
+        },
+        {
+         "_type": "span",
+         "_key": "s229",
+         "text": " Voisiko naapurisi tarvita apua nurmikonleikkuussa, koiran ulkoilutuksessa tai siivouksessa?",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b230",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s231",
+         "text": "Paikalliset yritykset:",
+         "marks": [
+          "strong"
+         ]
+        },
+        {
+         "_type": "span",
+         "_key": "s232",
+         "text": " Voisitko tarjota esimerkiksi valokuvausta, somesisältöjä tai muita palveluita alueesi yrityksille?",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b233",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s234",
+         "text": "Tapahtumat ja markkinat:",
+         "marks": [
+          "strong"
+         ]
+        },
+        {
+         "_type": "span",
+         "_key": "s235",
+         "text": " Jos valmistat tuotteita, voit selvittää mahdollisuuksia myydä niitä paikallisissa tapahtumissa.",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "calloutBlock",
+       "_key": "c236",
+       "style": "example",
+       "body": [
+        {
+         "_type": "block",
+         "_key": "b237",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s238",
+           "text": "Olet perustamassa kesäksi koiranulkoilutuspalvelua.",
+           "marks": []
+          }
+         ]
+        },
+        {
+         "_type": "block",
+         "_key": "b239",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s240",
+           "text": "Voisit aloittaa kertomalla palvelustasi oman alueesi asukkaille, julkaisemalla ilmoituksen paikallisessa Facebook-ryhmässä tai pyytämällä tuttavia vinkkaamaan palvelustasi koiranomistajille.",
+           "marks": []
+          }
+         ]
+        }
+       ],
+       "title": "Esimerkki"
+      },
+      {
+       "_type": "block",
+       "_key": "b241",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s242",
+         "text": "Ensimmäisen asiakkaan löytämiseen ei tarvita suurta mainosbudjettia. Tärkeintä on, että ihmiset saavat tietää palvelustasi.",
+         "marks": [
+          "strong"
+         ]
+        }
+       ]
+      },
+      {
+       "_type": "calloutBlock",
+       "_key": "c243",
+       "style": "tip",
+       "body": [
+        {
+         "_type": "block",
+         "_key": "b244",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s245",
+           "text": "Älä jää odottamaan, että asiakkaat löytävät sinut. Ota rohkeasti itse ensimmäinen askel!",
+           "marks": []
+          }
+         ]
+        }
+       ],
+       "title": "Muista tämä!"
+      },
+      {
+       "_type": "block",
+       "_key": "b246",
+       "style": "h2",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s247",
+         "text": "2. Miten kerrot tuotteestasi tai palvelustasi?",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b248",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s249",
+         "text": "Markkinointi tarkoittaa sitä, että kerrot ihmisille tuotteestasi tai palvelustasi ja herätät heidän luottamuksensa ja kiinnostuksensa.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b250",
+       "style": "h3",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s251",
+         "text": "Hyvä markkinointiviesti vastaa kuuteen kysymykseen",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b252",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s253",
+         "text": "Mitä myyt?",
+         "marks": [
+          "strong"
+         ]
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b254",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s255",
+         "text": "Kenelle tuote tai palvelu sopii?",
+         "marks": [
+          "strong"
+         ]
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b256",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s257",
+         "text": "Mitä hyötyä asiakas siitä saa?",
+         "marks": [
+          "strong"
+         ]
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b258",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s259",
+         "text": "Mikä on palvelun tai tuotteen lupaus?",
+         "marks": [
+          "strong"
+         ]
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b260",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s261",
+         "text": "Paljonko se maksaa?",
+         "marks": [
+          "strong"
+         ]
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b262",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s263",
+         "text": "Miten sinuun saa yhteyttä?",
+         "marks": [
+          "strong"
+         ]
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "calloutBlock",
+       "_key": "c264",
+       "style": "example",
+       "body": [
+        {
+         "_type": "block",
+         "_key": "b265",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s266",
+           "text": "Tarvitsetko apua koiran ulkoilutuksessa kesällä?",
+           "marks": [
+            "strong"
+           ]
+          }
+         ]
+        },
+        {
+         "_type": "block",
+         "_key": "b267",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s268",
+           "text": "16-vuotias lukiolainen tarjoaa luotettavaa koiranulkoilutusta Helsingin Lauttasaaressa.",
+           "marks": []
+          }
+         ]
+        },
+        {
+         "_type": "block",
+         "_key": "b269",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s270",
+           "text": "Huolehdin, että koirasi saa turvallisen ja mukavan ulkoiluhetken työpäiväsi tai muiden kiireidesi aikana. Sinä voit keskittyä omiin menoihisi hyvillä mielin!",
+           "marks": []
+          }
+         ]
+        },
+        {
+         "_type": "block",
+         "_key": "b271",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s272",
+           "text": "Hinta: 15 € / 30 minuuttia.",
+           "marks": [
+            "strong"
+           ]
+          }
+         ]
+        },
+        {
+         "_type": "block",
+         "_key": "b273",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s274",
+           "text": "Kiinnostuitko? Laita minulle viestiä!",
+           "marks": []
+          }
+         ]
+        }
+       ],
+       "title": "Esimerkki: Koiranulkoilutuspalvelu 🐶"
+      },
+      {
+       "_type": "block",
+       "_key": "b275",
+       "style": "h2",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s276",
+         "text": "3. Myynti on asiakkaan auttamista",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b277",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s278",
+         "text": "Moni ajattelee, että myyminen tarkoittaa asiakkaan suostuttelemista ostamaan jotakin.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b279",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s280",
+         "text": "Todellisuudessa hyvä myynti on ennen kaikkea asiakkaan tarpeiden ymmärtämistä ja sopivan ratkaisun tarjoamista.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b281",
+       "style": "h3",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s282",
+         "text": "Hyvän myyjän kolme tärkeää taitoa",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b283",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s284",
+         "text": "1. Kuuntele asiakasta.",
+         "marks": [
+          "strong"
+         ]
+        },
+        {
+         "_type": "span",
+         "_key": "s285",
+         "text": " Selvitä, mitä asiakas tarvitsee ja mikä hänelle on tärkeää.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b286",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s287",
+         "text": "2. Kerro selkeästi, mitä tarjoat.",
+         "marks": [
+          "strong"
+         ]
+        },
+        {
+         "_type": "span",
+         "_key": "s288",
+         "text": " Kerro, miten tuotteesi tai palvelusi auttaa asiakasta ja mitä se maksaa.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b289",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s290",
+         "text": "3. Uskalla kysyä kauppaa.",
+         "marks": [
+          "strong"
+         ]
+        },
+        {
+         "_type": "span",
+         "_key": "s291",
+         "text": " Jos asiakas vaikuttaa kiinnostuneelta, voit kysyä suoraan:",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b292",
+       "style": "blockquote",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s293",
+         "text": "\"Haluaisitko varata ensimmäisen ajan?\" tai: \"Sopisiko, että tulisin ensi viikolla tekemään työn?\"",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "videoBlock",
+       "_key": "v294",
+       "title": "Video – Miten saada ensimmäiset asiakkaat?"
+      },
+      {
+       "_type": "block",
+       "_key": "b295",
+       "style": "h2",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s296",
+         "text": "Entä jos asiakas ei osta?",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b297",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s298",
+         "text": "Usein ongelma ei ole liikeideasi, vaan se, ettei asiakas vielä ymmärrä, mitä tarjoat.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b299",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s300",
+         "text": "Asiakas ei välttämättä osta, koska hän ei ymmärrä:",
+         "marks": [
+          "strong"
+         ]
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b301",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s302",
+         "text": "Mitä myyt",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b303",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s304",
+         "text": "Kenelle tuotteesi tai palvelusi sopii",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b305",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s306",
+         "text": "Mitä hyötyä siitä on hänelle",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b307",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s308",
+         "text": "Miksi juuri sinulta kannattaa ostaa",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b309",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s310",
+         "text": "Jos kauppaa ei synny, mieti, miten voisit kertoa tuotteestasi tai palvelustasi vielä selkeämmin. Voit myös kysyä asiakkaalta, mikä häntä mietityttää.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b311",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s312",
+         "text": "Joskus asiakas ei vain tarvitse tuotettasi juuri nyt. Sekin kuuluu myyntiin.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "calloutBlock",
+       "_key": "c313",
+       "style": "good",
+       "body": [
+        {
+         "_type": "block",
+         "_key": "b314",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s315",
+           "text": "Älä siis luovuta ensimmäisen tai toisenkaan kielteisen vastauksen jälkeen!",
+           "marks": [
+            "strong"
+           ]
+          }
+         ]
+        }
+       ],
+       "title": "Älä luovuta!"
+      },
+      {
+       "_type": "block",
+       "_key": "b316",
+       "style": "h2",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s317",
+         "text": "Kuka voisi suositella sinua?",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b318",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s319",
+         "text": "Ensimmäiset asiakkaat tulevat usein tuttujen kautta. Moni ajattelee, että asiakkaita saa vain mainostamalla, mutta yksi tehokkaimmista tavoista löytää uusia asiakkaita on ",
+         "marks": []
+        },
+        {
+         "_type": "span",
+         "_key": "s320",
+         "text": "puskaradio",
+         "marks": [
+          "strong"
+         ]
+        },
+        {
+         "_type": "span",
+         "_key": "s321",
+         "text": ".",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b322",
+       "style": "h3",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s323",
+         "text": "Mitä puskaradio tarkoittaa?",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b324",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s325",
+         "text": "Puskaradio tarkoittaa sitä, että ihmiset kertovat tuotteestasi tai palvelustasi eteenpäin esimerkiksi:",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b326",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s327",
+         "text": "Kavereilleen",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b328",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s329",
+         "text": "Perheelleen",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b330",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s331",
+         "text": "Naapureilleen",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b332",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s333",
+         "text": "Omille tuttavilleen",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b334",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s335",
+         "text": "Sosiaalisessa mediassa",
+         "marks": []
+        }
+       ],
+       "listItem": "bullet",
+       "level": 1
+      },
+      {
+       "_type": "block",
+       "_key": "b336",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s337",
+         "text": "Ihmiset luottavat usein tuttujensa suosituksiin enemmän kuin mainoksiin.",
+         "marks": [
+          "strong"
+         ]
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b338",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s339",
+         "text": "Suosittelijoita voivat olla tyytyväisten asiakkaiden lisäksi myös ystäväsi, perheesi ja muut ihmiset, jotka tuntevat sinut ja osaamisesi.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b340",
+       "style": "h3",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s341",
+         "text": "Uskalla pyytää suosittelua!",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b342",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s343",
+         "text": "Voit esimerkiksi sanoa:",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b344",
+       "style": "blockquote",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s345",
+         "text": "\"Jos olit tyytyväinen palveluuni, olisi mahtavaa, jos vinkkaisit siitä myös kavereillesi!\"",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b346",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s347",
+         "text": "Voit myös pyytää asiakkaalta palautetta tai luvan käyttää hänen suositustaan markkinoinnissasi.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "calloutBlock",
+       "_key": "c348",
+       "style": "tip",
+       "body": [
+        {
+         "_type": "block",
+         "_key": "b349",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s350",
+           "text": "Hyvä asiakaskokemus on parasta markkinointia. Hoida sovitut asiat hyvin, pidä lupauksesi ja pyydä rohkeasti muita suosittelemaan sinua!",
+           "marks": []
+          }
+         ]
+        }
+       ],
+       "title": "Muista tämä!"
+      },
+      {
+       "_type": "imageBlock",
+       "_key": "i351",
+       "placeholderNote": "Tähän tulee kuva suosittelusta ja puskaradiosta (tyytyväinen asiakas kertoo palvelusta eteenpäin)."
+      }
+     ],
+     "quiz": {
+      "intro": "Vastaa moduulin lopuksi viiteen kysymykseen.",
+      "outro": "Onneksi olkoon – olet suorittanut Kesäyrittäjyysakatemian! 🎉 Hienoa työtä! Olet nyt käynyt läpi kaikki viisi moduulia ja ottanut tärkeän askeleen kohti omaa yrittäjyyttäsi.",
+      "questions": [
+       {
+        "_key": "q1",
+        "question": "Mistä kesäyrittäjä voi löytää ensimmäisiä asiakkaitaan?",
+        "options": [
+         {
+          "_key": "q1a",
+          "text": "Vain maksullisilla mainoksilla."
+         },
+         {
+          "_key": "q1b",
+          "text": "Esimerkiksi omista verkostoista, sosiaalisesta mediasta ja lähialueelta.",
+          "correct": true
+         },
+         {
+          "_key": "q1c",
+          "text": "Asiakkaita ei voi löytää ennen yrityksen perustamista."
+         }
+        ]
+       },
+       {
+        "_key": "q2",
+        "question": "Mitä hyvässä markkinointiviestissä kannattaa kertoa?",
+        "options": [
+         {
+          "_key": "q2a",
+          "text": "Mitä myyt, kenelle, millä hinnalla ja miten sinuun saa yhteyttä.",
+          "correct": true
+         },
+         {
+          "_key": "q2b",
+          "text": "Mahdollisimman paljon vaikeita ammattitermejä."
+         },
+         {
+          "_key": "q2c",
+          "text": "Vain yrityksen nimi."
+         }
+        ]
+       },
+       {
+        "_key": "q3",
+        "question": "Mikä on tärkeää hyvässä myyntitilanteessa?",
+        "options": [
+         {
+          "_key": "q3a",
+          "text": "Asiakkaan painostaminen ostamaan."
+         },
+         {
+          "_key": "q3b",
+          "text": "Asiakkaan tarpeiden kuunteleminen ja sopivan ratkaisun tarjoaminen.",
+          "correct": true
+         },
+         {
+          "_key": "q3c",
+          "text": "Mahdollisimman nopea puhuminen."
+         }
+        ]
+       },
+       {
+        "_key": "q4",
+        "question": "Mitä kannattaa tehdä, jos asiakas ei osta?",
+        "options": [
+         {
+          "_key": "q4a",
+          "text": "Lopettaa yrittäjyys heti."
+         },
+         {
+          "_key": "q4b",
+          "text": "Suuttua asiakkaalle."
+         },
+         {
+          "_key": "q4c",
+          "text": "Selvittää, ymmärsikö asiakas tarjouksesi, oppia tilanteesta ja jatkaa uusien asiakkaiden etsimistä.",
+          "correct": true
+         }
+        ]
+       },
+       {
+        "_key": "q5",
+        "question": "Miten tyytyväinen asiakas voi auttaa sinua saamaan uusia asiakkaita?",
+        "options": [
+         {
+          "_key": "q5a",
+          "text": "Suosittelemalla tuotettasi tai palveluasi muille.",
+          "correct": true
+         },
+         {
+          "_key": "q5b",
+          "text": "Pitämällä kokemuksensa aina salassa."
+         },
+         {
+          "_key": "q5c",
+          "text": "Tekemällä kaikki myyntityöt puolestasi."
+         }
+        ]
+       }
+      ]
+     },
+     "outroContent": [
+      {
+       "_type": "block",
+       "_key": "b352",
+       "style": "h2",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s353",
+         "text": "Haluaisitko päästä kokeilemaan kesäyrittäjyyttä oikeasti? 🚀",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "block",
+       "_key": "b354",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s355",
+         "text": "Kesäyrittäjyysakatemia on antanut sinulle perustiedot yrittäjyydestä. Jos haluat viedä oman liikeideasi käytäntöön, voit ilmoittaa kiinnostuksesi ohjattua kesäyrittäjyysohjelmaa kohtaan.",
+         "marks": []
+        }
+       ]
+      },
+      {
+       "_type": "ctaBlock",
+       "_key": "cta356",
+       "title": "Hae mukaan ohjattuun kesäyrittäjyysohjelmaan!",
+       "buttonLabel": "Jätä kiinnostuksesi kesäyrittäjyysohjelmaan",
+       "body": [
+        {
+         "_type": "block",
+         "_key": "b357",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s358",
+           "text": "Ohjatussa kesäyrittäjyysohjelmassa saat:",
+           "marks": []
+          }
+         ]
+        },
+        {
+         "_type": "block",
+         "_key": "b359",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s360",
+           "text": "💰 ",
+           "marks": []
+          },
+          {
+           "_type": "span",
+           "_key": "s361",
+           "text": "300 € taloudellista tukea",
+           "marks": [
+            "strong"
+           ]
+          },
+          {
+           "_type": "span",
+           "_key": "s362",
+           "text": " oman kesäyrityksesi käynnistämiseen.",
+           "marks": []
+          }
+         ],
+         "listItem": "bullet",
+         "level": 1
+        },
+        {
+         "_type": "block",
+         "_key": "b363",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s364",
+           "text": "🎓 ",
+           "marks": []
+          },
+          {
+           "_type": "span",
+           "_key": "s365",
+           "text": "Yrittäjyyskoulutusta",
+           "marks": [
+            "strong"
+           ]
+          },
+          {
+           "_type": "span",
+           "_key": "s366",
+           "text": ", jossa kehität ideaasi ja valmistaudut kesäyrittäjyyteen.",
+           "marks": []
+          }
+         ],
+         "listItem": "bullet",
+         "level": 1
+        },
+        {
+         "_type": "block",
+         "_key": "b367",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s368",
+           "text": "🤝 ",
+           "marks": []
+          },
+          {
+           "_type": "span",
+           "_key": "s369",
+           "text": "Henkilökohtaista valmennusta ja mentorointia",
+           "marks": [
+            "strong"
+           ]
+          },
+          {
+           "_type": "span",
+           "_key": "s370",
+           "text": " koko kesän ajan.",
+           "marks": []
+          }
+         ],
+         "listItem": "bullet",
+         "level": 1
+        },
+        {
+         "_type": "block",
+         "_key": "b371",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s372",
+           "text": "🚀 ",
+           "marks": []
+          },
+          {
+           "_type": "span",
+           "_key": "s373",
+           "text": "Mahdollisuuden kokeilla omaa liikeideaasi käytännössä",
+           "marks": [
+            "strong"
+           ]
+          },
+          {
+           "_type": "span",
+           "_key": "s374",
+           "text": " turvallisesti ja ohjatusti.",
+           "marks": []
+          }
+         ],
+         "listItem": "bullet",
+         "level": 1
+        },
+        {
+         "_type": "block",
+         "_key": "b375",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "s376",
+           "text": "Kerro meille, että olet kiinnostunut osallistumaan. Selvitämme, järjestetäänkö omassa kotikunnassasi kesäyrittäjyysohjelmaa ja miten voisit päästä mukaan. Jos kunnassasi ei vielä ole ohjelmaa, pyrimme edistämään mahdollisuutta järjestää sellainen myös siellä.",
+           "marks": []
+          }
+         ]
+        }
+       ],
+       "note": "Kiinnostuksen ilmoittaminen ei vielä sido sinua mihinkään eikä takaa ohjelmapaikkaa tai 300 euron tukea."
+      },
+      {
+       "_type": "block",
+       "_key": "b377",
+       "style": "normal",
+       "markDefs": [],
+       "children": [
+        {
+         "_type": "span",
+         "_key": "s378",
+         "text": "Sinulla on idea. Nyt on aika antaa sille mahdollisuus! 💛",
+         "marks": [
+          "strong"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

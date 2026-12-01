@@ -87,6 +87,13 @@ export default async function ModulePage({
         <Quiz quiz={courseModule.quiz} />
       ) : null}
 
+      {/* Testin jälkeinen loppuosio (esim. kurssin päätös ja jatkopolku) */}
+      {courseModule.outroContent?.length ? (
+        <section className="rounded-card bg-white p-6 sm:p-8 card-shadow">
+          <ModuleContent value={courseModule.outroContent} />
+        </section>
+      ) : null}
+
       {/* Suoritusmerkintä */}
       <section className="rounded-card bg-white p-6 text-center card-shadow sm:p-8">
         {isDone ? (

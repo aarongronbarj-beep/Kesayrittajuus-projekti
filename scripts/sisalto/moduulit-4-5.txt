@@ -1,0 +1,274 @@
+=== module-4 meta
+summary: Opit, millä eri tavoilla voit aloittaa kesäyrittäjänä ja miten huolehdit toimintasi raha-asioista.
+intro: Tervetuloa moduuliin! 🚀 Olet jo kehittänyt liikeideaasi ja miettinyt tuotteesi tai palvelusi hintaa. Seuraavaksi selvitetään, miten pääset aloittamaan kesäyrittäjyyden käytännössä. Tässä moduulissa opit, millä eri tavoilla voit aloittaa kesäyrittäjänä ja miten huolehdit toimintasi raha-asioista.
+quizIntro: Vastaa moduulin lopuksi viiteen kysymykseen.
+quizOutro: Hienoa, olet jo lähellä kesäyrittäjyyden aloittamista! 🎉 Nyt tiedät, mikä Y-tunnus on, millä eri tavoilla voit aloittaa kesäyrittäjänä ja miten huolehdit toimintasi raha-asioista. Sinun ei tarvitse osata kaikkea heti – monet asiat oppii parhaiten tekemällä. Seuraavassa moduulissa päästään myynnin pariin! Opit, miten löydät ensimmäiset asiakkaasi, kerrot tuotteestasi tai palvelustasi ja pääset tekemään ensimmäiset kauppasi.
+
+=== module-4 content
+## Yrityksen perustaminen – mikä on Y-tunnus?
+Kun perustat oman yrityksen, aloitat yritystoiminnan ja saat sille Y-tunnuksen eli yritys- ja yhteisötunnuksen. Se on yrityksen oma tunnistenumero, jonka avulla yritys voidaan tunnistaa.
+Y-tunnus näyttää esimerkiksi tältä: **1234567-8**
+Y-tunnusta käytetään esimerkiksi yrityksen laskutuksessa ja virallisessa asioinnissa. Voit hakea Y-tunnuksen OmaVerossa tai YTJ-palvelussa.
+[callout good] Voit aloittaa kesäyrittäjyyden myös ilman oman yrityksen perustamista ja Y-tunnusta
+Kesäyrittäjyyttä voi kokeilla kevyesti eri tavoilla. Seuraavaksi tutustut kolmeen vaihtoehtoon ja voit miettiä, mikä niistä sopii sinulle parhaiten.
+[/callout]
+
+## Kolme tapaa aloittaa kesäyrittäjänä
+Kesäyrittäjänä voit toimia eri tavoilla. Sopivin vaihtoehto riippuu esimerkiksi siitä, mitä myyt, kenelle myyt ja kuinka paljon aiot tehdä töitä.
+### 1. Oman verokortin kautta – muu tulonhankkimistoiminta
+Voit aloittaa pienimuotoisen kesäyrittäjyyden ilman omaa Y-tunnusta tai laskutuspalvelua.
+Tällöin myyt tuotteitasi tai palveluitasi yksityishenkilönä. Pidät itse kirjaa kaikista saamistasi tuloista ja toimintaan liittyvistä menoista sekä säilytät kuitit.
+Ilmoitat tulot ja menot omassa henkilökohtaisessa veroilmoituksessasi.
+Tämä vaihtoehto sopii erityisesti satunnaiseen ja pienimuotoiseen kesäyrittäjyyden kokeiluun, kun toiminta ei täytä elinkeinotoiminnan tunnusmerkkejä.
+### 2. Kevytyrittäjyys – laskutuspalvelun kautta
+Kevytyrittäjänä voit myydä omaa osaamistasi ilman, että perustat omaa toiminimeä.
+Rekisteröidyt laskutuspalveluun, kuten Eezyyn, Omapajaan tai UKKO.fi-palveluun, ja täytät palveluun omat tietosi sekä lisäät sinne verokorttisi.
+Kun olet tehnyt työn asiakkaalle, laskutuspalvelu lähettää laskun puolestasi ja hoitaa sovitut maksamiseen ja verotukseen liittyvät asiat.
+Esimerkiksi jos teet asiakkaalle valokuvauskeikan, voit laskuttaa työstä laskutuspalvelun kautta.
+Laskutuspalvelu veloittaa käytöstään palvelumaksun. Tarkista myös palvelun ikärajat ja ehdot.
+### 3. Oma toiminimi – oma Y-tunnus
+Toiminimi on yksi helpoimmista tavoista perustaa oma yritys.
+Kun perustat toiminimen, saat oman Y-tunnuksen ja voit laskuttaa asiakkaitasi suoraan. Vastaat itse yrityksesi taloudesta, kirjanpidosta ja veroasioista.
+Toiminimen perustaminen vaatii hieman enemmän selvittelyä ja vastuuta kuin toimiminen ilman Y-tunnusta tai laskutuspalvelun käyttäminen. Alle 18-vuotias tarvitsee perustamiseen huoltajansa suostumuksen.
+Toiminimi voi olla hyvä vaihtoehto, jos aiot harjoittaa yritystoimintaa säännöllisesti tai jatkaa sitä myös kesän jälkeen.
+[callout tip] Muista tämä!
+Jos olet vasta aloittamassa etkä vielä tiedä, kuinka paljon tai kuinka pitkään aiot tehdä yritystoimintaa, kannattaa valita mahdollisimman helppo tapa kokeilla omaa ideaasi. Voit aloittaa esimerkiksi pienimuotoisena muuna tulonhankkimistoimintana ilman Y-tunnusta tai hyödyntää laskutuspalvelua ja perustaa myöhemmin oman toiminimen.
+Voit pyytää sopivan toimintatavan valintaan apua kesäyrittäjyysvalmentajalta.
+[/callout]
+[video] Video – Kolme tapaa aloittaa kesäyrittäjänä
+
+## Miten asiakkaasi maksaa?
+Kun asiakas ostaa tuotteesi tai palvelusi, sinun täytyy sopia, miten hän maksaa ostoksensa.
+Yleisiä maksutapoja ovat esimerkiksi:
+- **Lasku**
+- **Käteinen**
+- **Mobiilimaksu**
+- **Korttikone**
+Valitse maksutapa, joka sopii toimintaasi ja on helppo myös asiakkaalle.
+### Mitä eroa on laskulla ja kuitilla?
+**Lasku** on maksupyyntö, jonka lähetät asiakkaalle. Laskussa kerrotaan esimerkiksi:
+- Mitä asiakas on ostanut.
+- Paljonko ostos maksaa.
+- Kenelle maksu suoritetaan.
+- Milloin maksu pitää maksaa.
+**Kuitti** on tosite siitä, että ostos on maksettu.
+Esimerkiksi jos asiakas ostaa sinulta 15 eurolla koruja ja maksaa käteisellä, annat hänelle kuitin ostoksesta.
+Jos käytät laskutuspalvelua, voit laatia laskun palvelun kautta. Jos toimit omalla toiminimellä, voit laatia laskun itse tai käyttää laskutusohjelmaa.
+[callout tip] Muista tämä!
+Säilytä myös itse kaikki toimintaasi liittyvät kuitit ja muut tositteet. Niiden avulla pystyt seuraamaan, mistä rahaa tulee ja mihin sitä kuluu.
+[/callout]
+
+## Kirjanpito – tiedä, paljonko tienaat
+Kirjanpito saattaa kuulostaa monimutkaiselta, mutta sen perusajatus on yksinkertainen. Sinun täytyy tietää, paljonko rahaa saat ja paljonko käytät toimintaasi. Näin näet, kannattaako kesäyrityksesi ja paljonko rahaa sinulle jää.
+### Esimerkki: Kesäyrittäjän tulot ja menot
+Olet myynyt kesän aikana itse tekemiäsi koruja.
+[table header footer num=1]
+ | Summa
+Myyntitulot | 300 €
+Materiaalit ja tarvikkeet | 80 €
+Tulos ennen veroja | 220 €
+[/table]
+Laskelma on yksinkertainen: **300 € − 80 € = 220 €**
+Olet siis saanut myynnistä 300 euroa ja käyttänyt tarvikkeisiin 80 euroa. Sinulle jää 220 euroa ennen mahdollisia veroja ja muita maksuja.
+### Miten pidät kirjaa tuloista ja menoista?
+Voit aloittaa yksinkertaisella taulukolla, johon merkitset jokaisen tulon ja menon.
+[table header footer num=2,3]
+Päivämäärä | Mitä tapahtui? | Tulot | Menot
+3.6. | Ostin korutarvikkeita |  | 40 €
+5.6. | Myin kaksi korua | 30 € |
+8.6. | Myin neljä korua | 60 € |
+10.6. | Ostin lisää tarvikkeita |  | 20 €
+Yhteensä |  | 90 € | 60 €
+[/table]
+Tässä esimerkissä sinulle on jäänyt 30 euroa ennen veroja ja muita mahdollisia maksuja.
+[callout tip] Muista nämä asiat
+- Merkitse kaikki tulot ja menot muistiin.
+- Säilytä ostokuitit ja myyntitositteet.
+- Älä sekoita kesäyrityksesi rahoja omiin henkilökohtaisiin menoihisi.
+- Tarkista säännöllisesti, paljonko olet tienannut.
+[/callout]
+Jos toimit ilman Y-tunnusta, tarvitset tiedot henkilökohtaista verotustasi varten. Jos perustat toiminimen, sinun täytyy lisäksi huolehtia yrityksen lakisääteisestä kirjanpidosta.
+[download] Lataa kesäyrittäjän kirjanpitotaulukko | Seuraa tulojasi ja menojasi helposti
+[video] Video – Näin seuraat kesäyrityksesi tuloja ja menoja
+
+## Entä verot ja vakuutukset?
+Kesäyrittäjänä sinun ei tarvitse olla veroasioiden asiantuntija, mutta muutama perusasia kannattaa tietää.
+### 1. Verotus – mitä vero tarkoittaa?
+Vero on rahaa, jota maksetaan yhteiskunnalle esimerkiksi ansaituista tuloista.
+Myös kesäyrittäjyydestä saadut tulot voivat olla veronalaisia. Se, miten verot hoidetaan, riippuu siitä, millä tavalla toimit.
+- **Jos toimit ilman Y-tunnusta:** Pidät kirjaa tuloistasi ja menoistasi sekä ilmoitat tulot ja vähennyskelpoiset menot henkilökohtaisessa veroilmoituksessasi. Verokortti ei yksin hoida näiden myyntitulojen verotusta.
+- **Jos käytät laskutuspalvelua:** Lisäät palveluun verokorttisi. Laskutuspalvelu hoitaa verojen ennakonpidätyksen eli verot.
+- **Jos sinulla on oma toiminimi:** Huolehdit yritystoimintasi veroista ja veroilmoituksista. Toiminimiyrittäjä maksaa ennakkoveroa arvioidun yritystuloksen perusteella.
+[callout info] Hyvä tietää!
+Vaikka ansaitsisit vain vähän rahaa, tulot täytyy ilmoittaa oikein. Verojen määrä riippuu omasta tilanteestasi ja tuloistasi.
+[/callout]
+### 2. Arvonlisävero eli ALV
+Arvonlisävero (ALV) on kulutusvero, joka lisätään tuotteen tai palvelun myyntihintaan ja jonka kuluttaja maksaa. Myyjä kerää arvonlisäveron asiakkaalta ja tilittää sen valtiolle.
+**Miten ALV liittyy kesäyrittäjyyteen?**
+- **Jos toimit ilman Y-tunnusta:** Kun kyse on pienimuotoisesta muusta tulonhankkimistoiminnasta, et lisää myyntihintoihisi arvonlisäveroa.
+- **Jos käytät laskutuspalvelua:** Laskutuspalvelu lisää laskuun arvonlisäveron automaattisesti ja huolehtii sen tilittämisestä valtiolle.
+- **Jos sinulla on oma toiminimi:** Sinun täytyy selvittää, pitääkö sinun liittyä arvonlisäverorekisteriin. Jos liikevaihtosi ylittää 20 000 euroa kalenterivuodessa, sinun täytyy rekisteröityä arvonlisäverovelvolliseksi.
+### 3. Vakuutukset – miksi niitä tarvitaan?
+Vakuutus auttaa tilanteissa, joissa tapahtuu vahinko tai tapaturma.
+Esimerkiksi jos käyt asiakkaan kotona siivoamassa ja vahingossa rikot kalliin esineen, vastuuvakuutus voi korvata vahingon vakuutusehtojen mukaisesti.
+Vakuutusten tarve riippuu siitä, millaista työtä teet.
+Yrittäjän eläkevakuutus eli YEL voi tulla pakolliseksi, jos yrittäjä on vähintään 18-vuotias ja muut vakuuttamisen ehdot täyttyvät. Lyhyessä kesäyrittäjyyden kokeilussa YEL ei yleensä tule ajankohtaiseksi, jos toiminta kestää alle neljä kuukautta.
+Jos käytät laskutuspalvelua, tarkista, mitä vakuutuksia palveluun kuuluu.
+[callout tip] Muista tämä!
+Sinun ei tarvitse selvittää kaikkia veroihin ja vakuutuksiin liittyviä asioita yksin. Voit pyytää apua kesäyrittäjyysvalmentajalta tai huoltajaltasi.
+Lisätietoja löydät myös osoitteista www.vero.fi ja www.suomi.fi.
+[/callout]
+
+## Tehtävä – Valmistaudu aloittamaan
+Nyt on aika miettiä, miten oma kesäyrittäjyytesi voisi toimia käytännössä.
+[callout task] Vastaa seuraaviin kysymyksiin
+**1. Millä tavalla aiot aloittaa kesäyrittäjänä?**
+- Muu tulonhankkimistoiminta ilman Y-tunnusta
+- Kevytyrittäjyys laskutuspalvelun kautta
+- Oma toiminimi
+**2. Miten asiakkaasi maksavat sinulle?** Mieti, käytätkö esimerkiksi laskutusta, käteistä tai mobiilimaksua.
+**3. Miten aiot seurata tulojasi ja menojasi?** Voit esimerkiksi käyttää kesäyrittäjän kirjanpitotaulukkoa.
+Kirjoita vastauksesi omaan liiketoimintasuunnitelmaasi.
+[/callout]
+
+=== module-4 quiz
+Q: Mikä on Y-tunnus?
+*Yrityksen oma tunnistenumero.
+Yrittäjän henkilökohtainen verokortti.
+Yrityksen pankkitilin numero.
+Q: Voiko kesäyrittäjyyden aloittaa ilman omaa Y-tunnusta?
+Ei koskaan.
+*Kyllä, esimerkiksi pienimuotoisena muuna tulonhankkimistoimintana tai laskutuspalvelun kautta.
+Vain jos ei saa yhtään asiakasta.
+Q: Mitä laskutuspalvelu tekee?
+Etsii automaattisesti asiakkaita.
+*Lähettää laskuja asiakkaillesi ja hoitaa sovittuja maksamiseen liittyviä asioita.
+Maksaa sinulle palkkaa, vaikka et tekisi töitä.
+Q: Mitä kirjanpidossa seurataan?
+*Yritystoiminnan tuloja ja menoja.
+Vain asiakkaiden määrää.
+Sosiaalisen median seuraajia.
+Q: Olet myynyt tuotteita 200 eurolla ja käyttänyt tarvikkeisiin 50 euroa. Paljonko sinulle jää ennen veroja ja muita maksuja?
+250 €
+*150 €
+50 €
+
+=== module-5 meta
+summary: Opit löytämään ensimmäiset asiakkaasi, markkinoimaan osaamistasi ja onnistumaan myynnissä.
+intro: Tervetuloa Kesäyrittäjyysakatemian viimeiseen moduuliin! 🚀 Olet jo kehittänyt liikeideaasi, miettinyt hinnoittelua ja tutustunut kesäyrittäjyyden aloittamiseen. Nyt on aika ottaa seuraava askel: löytää ensimmäiset asiakkaasi ja päästä tekemään kauppaa! Tässä moduulissa opit, miten löydät asiakkaita, markkinoit omaa osaamistasi ja onnistut myynnissä.
+quizIntro: Vastaa moduulin lopuksi viiteen kysymykseen.
+quizOutro: Onneksi olkoon – olet suorittanut Kesäyrittäjyysakatemian! 🎉 Hienoa työtä! Olet nyt käynyt läpi kaikki viisi moduulia ja ottanut tärkeän askeleen kohti omaa yrittäjyyttäsi.
+
+=== module-5 content
+## 1. Mistä löydät ensimmäiset asiakkaasi?
+Asiakkaat eivät yleensä löydä uutta yritystä itsestään. Sinun täytyy kertoa ihmisille, mitä tarjoat!
+Hyvä uutinen on, että ensimmäiset asiakkaat löytyvät usein yllättävän läheltä.
+### Aloita esimerkiksi näistä
+- **Omat verkostot:** Kerro liikeideastasi perheelle, ystäville, sukulaisille ja tuttaville.
+- **Sosiaalinen media:** Esittele tuotteitasi tai palveluitasi esimerkiksi Instagramissa, TikTokissa tai paikallisissa Facebook-ryhmissä.
+- **Oma asuinalue:** Voisiko naapurisi tarvita apua nurmikonleikkuussa, koiran ulkoilutuksessa tai siivouksessa?
+- **Paikalliset yritykset:** Voisitko tarjota esimerkiksi valokuvausta, somesisältöjä tai muita palveluita alueesi yrityksille?
+- **Tapahtumat ja markkinat:** Jos valmistat tuotteita, voit selvittää mahdollisuuksia myydä niitä paikallisissa tapahtumissa.
+[callout example] Esimerkki
+Olet perustamassa kesäksi koiranulkoilutuspalvelua.
+Voisit aloittaa kertomalla palvelustasi oman alueesi asukkaille, julkaisemalla ilmoituksen paikallisessa Facebook-ryhmässä tai pyytämällä tuttavia vinkkaamaan palvelustasi koiranomistajille.
+[/callout]
+**Ensimmäisen asiakkaan löytämiseen ei tarvita suurta mainosbudjettia. Tärkeintä on, että ihmiset saavat tietää palvelustasi.**
+[callout tip] Muista tämä!
+Älä jää odottamaan, että asiakkaat löytävät sinut. Ota rohkeasti itse ensimmäinen askel!
+[/callout]
+
+## 2. Miten kerrot tuotteestasi tai palvelustasi?
+Markkinointi tarkoittaa sitä, että kerrot ihmisille tuotteestasi tai palvelustasi ja herätät heidän luottamuksensa ja kiinnostuksensa.
+### Hyvä markkinointiviesti vastaa kuuteen kysymykseen
+- **Mitä myyt?**
+- **Kenelle tuote tai palvelu sopii?**
+- **Mitä hyötyä asiakas siitä saa?**
+- **Mikä on palvelun tai tuotteen lupaus?**
+- **Paljonko se maksaa?**
+- **Miten sinuun saa yhteyttä?**
+[callout example] Esimerkki: Koiranulkoilutuspalvelu 🐶
+**Tarvitsetko apua koiran ulkoilutuksessa kesällä?**
+16-vuotias lukiolainen tarjoaa luotettavaa koiranulkoilutusta Helsingin Lauttasaaressa.
+Huolehdin, että koirasi saa turvallisen ja mukavan ulkoiluhetken työpäiväsi tai muiden kiireidesi aikana. Sinä voit keskittyä omiin menoihisi hyvillä mielin!
+**Hinta: 15 € / 30 minuuttia.**
+Kiinnostuitko? Laita minulle viestiä!
+[/callout]
+
+## 3. Myynti on asiakkaan auttamista
+Moni ajattelee, että myyminen tarkoittaa asiakkaan suostuttelemista ostamaan jotakin.
+Todellisuudessa hyvä myynti on ennen kaikkea asiakkaan tarpeiden ymmärtämistä ja sopivan ratkaisun tarjoamista.
+### Hyvän myyjän kolme tärkeää taitoa
+**1. Kuuntele asiakasta.** Selvitä, mitä asiakas tarvitsee ja mikä hänelle on tärkeää.
+**2. Kerro selkeästi, mitä tarjoat.** Kerro, miten tuotteesi tai palvelusi auttaa asiakasta ja mitä se maksaa.
+**3. Uskalla kysyä kauppaa.** Jos asiakas vaikuttaa kiinnostuneelta, voit kysyä suoraan:
+> "Haluaisitko varata ensimmäisen ajan?" tai: "Sopisiko, että tulisin ensi viikolla tekemään työn?"
+[video] Video – Miten saada ensimmäiset asiakkaat?
+
+## Entä jos asiakas ei osta?
+Usein ongelma ei ole liikeideasi, vaan se, ettei asiakas vielä ymmärrä, mitä tarjoat.
+**Asiakas ei välttämättä osta, koska hän ei ymmärrä:**
+- Mitä myyt
+- Kenelle tuotteesi tai palvelusi sopii
+- Mitä hyötyä siitä on hänelle
+- Miksi juuri sinulta kannattaa ostaa
+Jos kauppaa ei synny, mieti, miten voisit kertoa tuotteestasi tai palvelustasi vielä selkeämmin. Voit myös kysyä asiakkaalta, mikä häntä mietityttää.
+Joskus asiakas ei vain tarvitse tuotettasi juuri nyt. Sekin kuuluu myyntiin.
+[callout good] Älä luovuta!
+**Älä siis luovuta ensimmäisen tai toisenkaan kielteisen vastauksen jälkeen!**
+[/callout]
+
+## Kuka voisi suositella sinua?
+Ensimmäiset asiakkaat tulevat usein tuttujen kautta. Moni ajattelee, että asiakkaita saa vain mainostamalla, mutta yksi tehokkaimmista tavoista löytää uusia asiakkaita on **puskaradio**.
+### Mitä puskaradio tarkoittaa?
+Puskaradio tarkoittaa sitä, että ihmiset kertovat tuotteestasi tai palvelustasi eteenpäin esimerkiksi:
+- Kavereilleen
+- Perheelleen
+- Naapureilleen
+- Omille tuttavilleen
+- Sosiaalisessa mediassa
+**Ihmiset luottavat usein tuttujensa suosituksiin enemmän kuin mainoksiin.**
+Suosittelijoita voivat olla tyytyväisten asiakkaiden lisäksi myös ystäväsi, perheesi ja muut ihmiset, jotka tuntevat sinut ja osaamisesi.
+### Uskalla pyytää suosittelua!
+Voit esimerkiksi sanoa:
+> "Jos olit tyytyväinen palveluuni, olisi mahtavaa, jos vinkkaisit siitä myös kavereillesi!"
+Voit myös pyytää asiakkaalta palautetta tai luvan käyttää hänen suositustaan markkinoinnissasi.
+[callout tip] Muista tämä!
+Hyvä asiakaskokemus on parasta markkinointia. Hoida sovitut asiat hyvin, pidä lupauksesi ja pyydä rohkeasti muita suosittelemaan sinua!
+[/callout]
+[image] Tähän tulee kuva suosittelusta ja puskaradiosta (tyytyväinen asiakas kertoo palvelusta eteenpäin).
+
+=== module-5 outro
+## Haluaisitko päästä kokeilemaan kesäyrittäjyyttä oikeasti? 🚀
+Kesäyrittäjyysakatemia on antanut sinulle perustiedot yrittäjyydestä. Jos haluat viedä oman liikeideasi käytäntöön, voit ilmoittaa kiinnostuksesi ohjattua kesäyrittäjyysohjelmaa kohtaan.
+[cta] Hae mukaan ohjattuun kesäyrittäjyysohjelmaan! | Jätä kiinnostuksesi kesäyrittäjyysohjelmaan | Kiinnostuksen ilmoittaminen ei vielä sido sinua mihinkään eikä takaa ohjelmapaikkaa tai 300 euron tukea.
+Ohjatussa kesäyrittäjyysohjelmassa saat:
+- 💰 **300 € taloudellista tukea** oman kesäyrityksesi käynnistämiseen.
+- 🎓 **Yrittäjyyskoulutusta**, jossa kehität ideaasi ja valmistaudut kesäyrittäjyyteen.
+- 🤝 **Henkilökohtaista valmennusta ja mentorointia** koko kesän ajan.
+- 🚀 **Mahdollisuuden kokeilla omaa liikeideaasi käytännössä** turvallisesti ja ohjatusti.
+Kerro meille, että olet kiinnostunut osallistumaan. Selvitämme, järjestetäänkö omassa kotikunnassasi kesäyrittäjyysohjelmaa ja miten voisit päästä mukaan. Jos kunnassasi ei vielä ole ohjelmaa, pyrimme edistämään mahdollisuutta järjestää sellainen myös siellä.
+[/cta]
+**Sinulla on idea. Nyt on aika antaa sille mahdollisuus! 💛**
+
+=== module-5 quiz
+Q: Mistä kesäyrittäjä voi löytää ensimmäisiä asiakkaitaan?
+Vain maksullisilla mainoksilla.
+*Esimerkiksi omista verkostoista, sosiaalisesta mediasta ja lähialueelta.
+Asiakkaita ei voi löytää ennen yrityksen perustamista.
+Q: Mitä hyvässä markkinointiviestissä kannattaa kertoa?
+*Mitä myyt, kenelle, millä hinnalla ja miten sinuun saa yhteyttä.
+Mahdollisimman paljon vaikeita ammattitermejä.
+Vain yrityksen nimi.
+Q: Mikä on tärkeää hyvässä myyntitilanteessa?
+Asiakkaan painostaminen ostamaan.
+*Asiakkaan tarpeiden kuunteleminen ja sopivan ratkaisun tarjoaminen.
+Mahdollisimman nopea puhuminen.
+Q: Mitä kannattaa tehdä, jos asiakas ei osta?
+Lopettaa yrittäjyys heti.
+Suuttua asiakkaalle.
+*Selvittää, ymmärsikö asiakas tarjouksesi, oppia tilanteesta ja jatkaa uusien asiakkaiden etsimistä.
+Q: Miten tyytyväinen asiakas voi auttaa sinua saamaan uusia asiakkaita?
+*Suosittelemalla tuotettasi tai palveluasi muille.
+Pitämällä kokemuksensa aina salassa.
+Tekemällä kaikki myyntityöt puolestasi.

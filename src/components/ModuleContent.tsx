@@ -10,6 +10,8 @@ import type {
   ImageBlock,
   DownloadBlock,
   CalloutBlock,
+  TableBlock,
+  CtaBlock,
 } from "@/lib/sanity";
 import VideoEmbed from "./VideoEmbed";
 import Placeholder from "./Placeholder";
@@ -29,6 +31,16 @@ const CALLOUT_STYLES = {
     wrapper: "border-accent/25 bg-accent-soft",
     badge: "bg-accent text-white",
     icon: "ℹ️",
+  },
+  task: {
+    wrapper: "border-brand/30 bg-white ring-4 ring-brand-soft",
+    badge: "bg-brand text-white",
+    icon: "✍️",
+  },
+  example: {
+    wrapper: "border-ink/10 bg-sand",
+    badge: "bg-ink text-white",
+    icon: "💬",
   },
 } as const;
 
@@ -153,15 +165,128 @@ function Download({ value }: { value: DownloadBlock }) {
   );
 }
 
+function Table({ value }: { value: TableBlock }) {
+  const rows = value.rows ?? [];
+  if (rows.length === 0) return null;
+  const header = value.hasHeader ? rows[0] : null;
+  const body = rows.slice(header ? 1 : 0, value.hasFooter ? -1 : undefined);
+  const footer = value.hasFooter ? rows[rows.length - 1] : null;
+  const numeric = new Set(value.numericColumns ?? []);
+  const align = (i: number) => (numeric.has(i) ? "text-right tabular-nums" : "text-left");
+
+  return (
+    <figure className="my-6">
+      {value.title ? (
+        <figcaption className="mb-2 text-sm font-bold text-ink">
+          {value.title}
+        </figcaption>
+      ) : null}
+      <div className="overflow-x-auto rounded-card border border-ink/10">
+        <table className="w-full min-w-[22rem] border-collapse text-sm">
+          {header ? (
+            <thead className="bg-brand-soft text-ink">
+              <tr>
+                {header.cells.map((c, i) => (
+                  <th key={i} scope="col" className={`px-4 py-2.5 font-semibold ${align(i)}`}>
+                    {c}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+          ) : null}
+          <tbody className="text-ink-soft">
+            {body.map((r) => (
+              <tr key={r._key} className="border-t border-ink/10">
+                {r.cells.map((c, i) => (
+                  <td key={i} className={`px-4 py-2.5 ${align(i)}`}>
+                    {c}
+                  </td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+          {footer ? (
+            <tfoot className="border-t-2 border-brand/30 bg-sand font-bold text-ink">
+              <tr>
+                {footer.cells.map((c, i) => (
+                  <td key={i} className={`px-4 py-2.5 ${align(i)}`}>
+                    {c}
+                  </td>
+                ))}
+              </tr>
+            </tfoot>
+          ) : null}
+        </table>
+      </div>
+    </figure>
+  );
+}
+
+function Cta({ value }: { value: CtaBlock }) {
+  return (
+    <aside className="my-8 overflow-hidden rounded-card bg-brand p-6 text-white sm:p-8">
+      <p className="text-xl font-extrabold sm:text-2xl">{value.title}</p>
+      {value.body?.length ? (
+        <div className="mt-3 space-y-3 text-white/90 [&_strong]:text-white [&_p]:mb-0 [&_ul]:mb-0 [&_ul]:text-white/90 [&_li]:marker:text-white">
+          <PortableText value={value.body} components={ctaComponents} />
+        </div>
+      ) : null}
+      <div className="mt-6">
+        {value.url ? (
+          <a
+            href={value.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block rounded-pill bg-accent px-7 py-3 font-bold text-white transition hover:bg-accent-dark"
+          >
+            👉 {value.buttonLabel}
+          </a>
+        ) : (
+          <span className="inline-block rounded-pill border-2 border-dashed border-white/50 px-7 py-3 font-bold text-white/80">
+            👉 {value.buttonLabel} <span className="font-medium">(linkki lisätään pian)</span>
+          </span>
+        )}
+      </div>
+      {value.note ? (
+        <p className="mt-4 text-xs font-medium text-white/80">{value.note}</p>
+      ) : null}
+    </aside>
+  );
+}
+
+// CTA-laatikon sininen tausta vaatii vaalean tekstin, joten oma kevyt komponenttisetti.
+const ctaComponents: PortableTextComponents = {
+  block: {
+    normal: ({ children }) => <p className="leading-relaxed">{children}</p>,
+  },
+  list: {
+    bullet: ({ children }) => <ul className="space-y-2">{children}</ul>,
+  },
+  listItem: {
+    bullet: ({ children }) => <li className="leading-relaxed">{children}</li>,
+  },
+  marks: {
+    strong: ({ children }) => <strong className="font-bold">{children}</strong>,
+  },
+};
+
 const components: PortableTextComponents = {
   block: {
+    // Pääotsikot jaksottavat tekstin: värillinen, isompi otsikko ja erotinviiva
+    // edellisen osion jälkeen (ei sisällön alussa).
     h2: ({ children }) => (
-      <h2 className="mt-10 mb-3 text-xl font-bold text-ink first:mt-0">
+      <h2 className="mt-12 mb-4 border-t border-ink/10 pt-10 text-2xl font-extrabold leading-tight text-brand first:mt-0 first:border-t-0 first:pt-0 sm:text-[1.7rem]">
+        <span
+          className="mb-3 block h-1.5 w-12 rounded-pill bg-accent"
+          aria-hidden
+        />
         {children}
       </h2>
     ),
     h3: ({ children }) => (
-      <h3 className="mt-7 mb-2 text-lg font-semibold text-ink">{children}</h3>
+      <h3 className="mt-8 mb-3 text-lg font-bold text-ink sm:text-xl">
+        <span className="border-b-[3px] border-accent/40 pb-0.5">{children}</span>
+      </h3>
     ),
     normal: ({ children }) => (
       <p className="mb-4 leading-relaxed text-ink-soft">{children}</p>
@@ -211,6 +336,8 @@ const components: PortableTextComponents = {
     calloutBlock: ({ value }: { value: CalloutBlock }) => (
       <Callout value={value} />
     ),
+    tableBlock: ({ value }: { value: TableBlock }) => <Table value={value} />,
+    ctaBlock: ({ value }: { value: CtaBlock }) => <Cta value={value} />,
   },
 };
 

@@ -51,9 +51,37 @@ export interface DownloadBlock {
 export interface CalloutBlock {
   _type: "calloutBlock";
   _key: string;
-  style?: "tip" | "good" | "info";
+  style?: "tip" | "good" | "info" | "task" | "example";
   title?: string;
   body?: PortableTextBlock[];
+}
+
+export interface TableRow {
+  _key: string;
+  cells: string[];
+}
+
+export interface TableBlock {
+  _type: "tableBlock";
+  _key: string;
+  title?: string;
+  /** Ensimmäinen rivi on otsikkorivi. */
+  hasHeader?: boolean;
+  /** Viimeinen rivi on yhteenvetorivi (lihavoitu). */
+  hasFooter?: boolean;
+  /** Sarakkeet, jotka tasataan oikealle (rahasummat). */
+  numericColumns?: number[];
+  rows?: TableRow[];
+}
+
+export interface CtaBlock {
+  _type: "ctaBlock";
+  _key: string;
+  title: string;
+  body?: PortableTextBlock[];
+  buttonLabel: string;
+  url?: string;
+  note?: string;
 }
 
 export type ModuleContentBlock =
@@ -61,7 +89,9 @@ export type ModuleContentBlock =
   | VideoBlock
   | ImageBlock
   | DownloadBlock
-  | CalloutBlock;
+  | CalloutBlock
+  | TableBlock
+  | CtaBlock;
 
 /* ---------- Testi ---------- */
 
@@ -106,6 +136,8 @@ export interface CourseModule {
   durationMinutes?: number;
   content?: ModuleContentBlock[];
   quiz?: Quiz;
+  /** Testin jälkeen näytettävä sisältö (esim. kurssin päätös ja jatkopolku). */
+  outroContent?: ModuleContentBlock[];
 }
 
 export interface StudyMethod {
@@ -131,11 +163,13 @@ export interface CourseInfo {
 
 // Materiaalien tiedosto-URL ratkaistaan jo kyselyssä, jotta komponentit
 // saavat valmiin latauslinkin (tai undefined, jos tiedostoa ei ole vielä).
-const contentProjection = groq`
-  content[]{
+const blockProjection = groq`{
     ...,
     _type == "downloadBlock" => { _type, _key, title, description, "url": file.asset->url }
-  }
+  }`;
+const contentProjection = groq`
+  content[]${blockProjection},
+  outroContent[]${blockProjection}
 `;
 
 export async function getCourseInfo(): Promise<CourseInfo | null> {
