@@ -97,6 +97,10 @@ export async function register(formData: FormData) {
 
 /** Sovelluksen julkinen osoite palautuslinkkiä varten (toimii myös muilla porteilla). */
 async function appOrigin(): Promise<string> {
+  // Vercelissä käytetään aina tuotantodomainia: deploykohtaiset osoitteet
+  // (projekti-xxxx.vercel.app) eivät ole Nhostin sallittujen listalla.
+  const prod = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+  if (process.env.VERCEL && prod) return `https://${prod}`;
   const h = await headers();
   const host = h.get("x-forwarded-host") ?? h.get("host") ?? "localhost:3000";
   const proto =
