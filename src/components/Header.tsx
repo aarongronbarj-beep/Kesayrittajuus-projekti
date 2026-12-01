@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { logout } from "@/app/(auth)/actions";
 
@@ -9,15 +10,17 @@ export default function Header({
   return (
     <header className="sticky top-0 z-20 bg-white/90 backdrop-blur border-b border-ink/5">
       <div className="mx-auto flex h-16 max-w-5xl items-center justify-between px-4 sm:px-6">
-        <Link href="/kurssi" className="flex items-center gap-2">
-          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-brand text-white font-bold">
-            K
-          </span>
-          <span className="font-bold text-ink leading-tight">
+        <Link href="/kurssi" className="flex items-center gap-3">
+          <Image
+            src="/kesayrittajat-logo.png"
+            alt="Kesäyrittäjät"
+            width={302}
+            height={176}
+            priority
+            className="h-10 w-auto"
+          />
+          <span className="hidden border-l border-ink/10 pl-3 font-bold leading-tight text-ink sm:block">
             Kesäyrittäjyysakatemia
-            <span className="block text-[11px] font-medium text-ink-muted -mt-0.5">
-              Kesäyrittäjät.fi
-            </span>
           </span>
         </Link>
 
