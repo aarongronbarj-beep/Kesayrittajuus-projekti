@@ -276,10 +276,6 @@ const components: PortableTextComponents = {
     // edellisen osion jälkeen (ei sisällön alussa).
     h2: ({ children }) => (
       <h2 className="mt-12 mb-4 border-t border-ink/10 pt-10 text-2xl font-extrabold leading-tight text-brand first:mt-0 first:border-t-0 first:pt-0 sm:text-[1.7rem]">
-        <span
-          className="mb-3 block h-1.5 w-12 rounded-pill bg-accent"
-          aria-hidden
-        />
         {children}
       </h2>
     ),
