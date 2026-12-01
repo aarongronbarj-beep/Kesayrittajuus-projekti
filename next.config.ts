@@ -4,6 +4,10 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: __dirname,
   },
+  // PDF-todistus lukee logon levyltä; varmistetaan, että se on mukana funktiossa.
+  outputFileTracingIncludes: {
+    "/api/todistus": ["./public/kesayrittajat-logo.png"],
+  },
   images: {
     remotePatterns: [
       {

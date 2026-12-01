@@ -1,6 +1,9 @@
+import { readFile } from "node:fs/promises";
+import path from "node:path";
 import { NextResponse } from "next/server";
 import {
   Document,
+  Image,
   Page,
   Text,
   View,
@@ -33,6 +36,11 @@ const styles = StyleSheet.create({
     padding: 40,
     alignItems: "center",
     justifyContent: "center",
+  },
+  logo: {
+    width: 130,
+    height: 76,
+    marginBottom: 18,
   },
   badge: {
     fontSize: 12,
@@ -123,6 +131,11 @@ export async function GET() {
     year: "numeric",
   });
 
+  // Logo puuttuessaan ei estä todistuksen lataamista.
+  const logo = await readFile(
+    path.join(process.cwd(), "public", "kesayrittajat-logo.png"),
+  ).catch(() => null);
+
   const buffer = await renderToBuffer(
     <Document
       title={`Todistus – ${info?.title ?? "Kesäyrittäjyysakatemia"}`}
@@ -130,6 +143,10 @@ export async function GET() {
     >
       <Page size="A4" orientation="landscape" style={styles.page}>
         <View style={styles.frame}>
+          {logo ? (
+            // eslint-disable-next-line jsx-a11y/alt-text -- react-pdf Image ei tue alt-tekstiä
+            <Image src={logo} style={styles.logo} />
+          ) : null}
           <Text style={styles.badge}>
             {info?.certificateTitle ?? "Todistus"}
           </Text>
