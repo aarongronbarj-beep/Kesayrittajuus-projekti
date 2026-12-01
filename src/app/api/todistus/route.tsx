@@ -4,6 +4,7 @@ import { NextResponse } from "next/server";
 import {
   Document,
   Image,
+  Link,
   Page,
   Text,
   View,
@@ -91,6 +92,10 @@ const styles = StyleSheet.create({
     color: INK_SOFT,
     fontFamily: "Helvetica-Bold",
   },
+  footerLink: {
+    color: BRAND,
+    textDecoration: "underline",
+  },
 });
 
 export async function GET() {
@@ -167,7 +172,12 @@ export async function GET() {
           </Text>
 
           <View style={styles.divider} />
-          <Text style={styles.footer}>Kesäyrittäjät.fi · Kesäyrittäjyysakatemia</Text>
+          <Text style={styles.footer}>
+            <Link src="https://www.kesayrittajat.fi" style={styles.footerLink}>
+              Kesäyrittäjät.fi
+            </Link>
+            {" · Kesäyrittäjyysakatemia"}
+          </Text>
         </View>
       </Page>
     </Document>,
