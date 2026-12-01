@@ -51,9 +51,17 @@ export default async function LoginPage({
           />
         </div>
         <div>
-          <label htmlFor="password" className="mb-1 block text-sm font-semibold text-ink">
-            Salasana
-          </label>
+          <div className="mb-1 flex items-baseline justify-between gap-2">
+            <label htmlFor="password" className="block text-sm font-semibold text-ink">
+              Salasana
+            </label>
+            <Link
+              href="/unohtunut-salasana"
+              className="text-xs font-semibold text-brand hover:text-brand-dark"
+            >
+              Unohtuiko salasana?
+            </Link>
+          </div>
           <input
             id="password"
             name="password"

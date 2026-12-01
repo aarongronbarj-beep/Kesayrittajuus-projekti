@@ -32,8 +32,10 @@ version = 20
 version = '0.36.0'
 
 [auth.redirections]
-clientUrl = 'http://localhost:3000'
-allowedUrls = []
+# clientUrl = tuotanto (oletusohjaus sähköpostilinkeille). Salasanan palautus
+# ohjaa sovelluksen /uusi-salasana-sivulle; dev-osoitteiden pitää olla sallittuja.
+clientUrl = 'https://kesayrittajyysakatemia.vercel.app'
+allowedUrls = ['http://localhost:3000']
 
 [auth.signUp]
 enabled = true
