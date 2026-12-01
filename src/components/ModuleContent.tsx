@@ -123,13 +123,13 @@ function ContentImage({ value }: { value: ImageBlock }) {
   );
 }
 
-const FILE_TYPES: Record<string, { label: string; color: string }> = {
-  xlsx: { label: "Excel", color: "bg-green-700" },
-  xls: { label: "Excel", color: "bg-green-700" },
-  docx: { label: "Word", color: "bg-blue-700" },
-  doc: { label: "Word", color: "bg-blue-700" },
-  pdf: { label: "PDF", color: "bg-red-700" },
-  pptx: { label: "PowerPoint", color: "bg-orange-700" },
+const FILE_TYPES: Record<string, string> = {
+  xlsx: "Excel",
+  xls: "Excel",
+  docx: "Word",
+  doc: "Word",
+  pdf: "PDF",
+  pptx: "PowerPoint",
 };
 
 function formatSize(bytes?: number) {
@@ -154,8 +154,8 @@ function Download({ value }: { value: DownloadBlock }) {
 
   if (!value.url) {
     return (
-      <div className="my-6 flex items-center gap-4 rounded-card border-2 border-dashed border-ink/15 bg-sand p-4">
-        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-ink/5 text-xl" aria-hidden>
+      <div className="my-4 flex items-center gap-3 rounded-card border-2 border-dashed border-ink/15 bg-sand p-4">
+        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-ink/5 text-lg" aria-hidden>
           📄
         </span>
         <span className="min-w-0 flex-1">
@@ -166,7 +166,7 @@ function Download({ value }: { value: DownloadBlock }) {
     );
   }
 
-  const meta = [type?.label ?? ext?.toUpperCase(), formatSize(value.size)]
+  const meta = [type ?? ext?.toUpperCase(), formatSize(value.size)]
     .filter(Boolean)
     .join(" · ");
 
@@ -174,31 +174,18 @@ function Download({ value }: { value: DownloadBlock }) {
     <a
       href={`${value.url}?dl=`}
       download
-      className="group my-6 flex flex-col gap-4 rounded-card border-2 border-brand/25 bg-brand-soft p-4 transition hover:border-brand hover:shadow-md sm:flex-row sm:items-center"
+      className="group my-4 flex items-center gap-3 rounded-card border border-ink/10 bg-white p-4 transition hover:border-brand"
     >
-      {/* Tiedostokuvake ja tyyppimerkki */}
-      <span className="relative flex h-14 w-12 shrink-0 items-end justify-center self-start rounded-lg border-2 border-brand/30 bg-white pb-1.5 sm:self-center" aria-hidden>
-        <DownloadIcon className="absolute top-2 h-5 w-5 text-brand" />
-        {ext ? (
-          <span className={`rounded px-1 text-[0.6rem] font-bold uppercase leading-4 text-white ${type?.color ?? "bg-ink-soft"}`}>
-            {ext}
-          </span>
-        ) : null}
+      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-soft text-brand" aria-hidden>
+        <DownloadIcon className="h-5 w-5" />
       </span>
-
       <span className="min-w-0 flex-1">
-        <span className="mb-0.5 block text-xs font-bold uppercase tracking-wide text-brand">
-          Ladattava materiaali
+        <span className="block font-semibold text-ink">{value.title}</span>
+        <span className="block text-xs text-ink-muted">
+          {[value.description, meta].filter(Boolean).join(" · ")}
         </span>
-        <span className="block font-bold text-ink">{value.title}</span>
-        {value.description ? (
-          <span className="block text-sm text-ink-soft">{value.description}</span>
-        ) : null}
-        {meta ? <span className="mt-1 block text-xs text-ink-muted">{meta}</span> : null}
       </span>
-
-      <span className="inline-flex shrink-0 items-center justify-center gap-2 rounded-pill bg-brand px-5 py-2.5 text-sm font-bold text-white transition group-hover:bg-brand-dark">
-        <DownloadIcon className="h-4 w-4" />
+      <span className="shrink-0 text-sm font-semibold text-brand group-hover:text-brand-dark">
         Lataa
       </span>
     </a>
