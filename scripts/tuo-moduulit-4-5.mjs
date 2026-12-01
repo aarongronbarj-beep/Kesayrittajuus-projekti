@@ -14,20 +14,28 @@
 import { readFile } from "node:fs/promises";
 import { createClient } from "@sanity/client";
 
-const commit = process.argv.includes("--commit");
+// sanity exec ei välitä omia argumentteja luotettavasti, joten myös env-muuttuja käy.
+const commit = process.argv.includes("--commit") || process.env.COMMIT === "1";
 const token = process.env.SANITY_API_WRITE_TOKEN;
-if (!token) {
-  console.error("SANITY_API_WRITE_TOKEN puuttuu (.env.local).");
-  process.exit(1);
-}
 
-const client = createClient({
-  projectId: process.env.NEXT_PUBLIC_SANITY_PROJECT_ID,
-  dataset: process.env.NEXT_PUBLIC_SANITY_DATASET,
-  apiVersion: "2025-01-01",
-  token,
-  useCdn: false,
-});
+// 1) Kirjoitustoken .env.localista, tai
+// 2) oma Sanity-kirjautuminen: ajetaan `sanity exec … --with-user-token` (ks. scripts/sanity.cli.js)
+const client = token
+  ? createClient({
+      projectId: process.env.NEXT_PUBLIC_SANITY_PROJECT_ID,
+      dataset: process.env.NEXT_PUBLIC_SANITY_DATASET,
+      apiVersion: "2025-01-01",
+      token,
+      useCdn: false,
+    })
+  : await import("sanity/cli")
+      .then(({ getCliClient }) => getCliClient({ apiVersion: "2025-01-01" }))
+      .catch(() => {
+        console.error(
+          "Ei kirjoitusoikeutta: lisää SANITY_API_WRITE_TOKEN tai aja `sanity exec … --with-user-token`.",
+        );
+        process.exit(1);
+      });
 
 const dir = new URL("./sisalto/", import.meta.url);
 const { mutations } = JSON.parse(
